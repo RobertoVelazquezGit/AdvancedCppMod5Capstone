@@ -4,20 +4,28 @@ The diagrams use Mermaid and can be displayed in a Markdown viewer with Mermaid 
 
 ## 1. What `main` currently executes
 
-If test suites are enabled through `RunConfig.h`, `main` runs them and exits. Otherwise, it reads the arguments and constructs `TextAnalysisSystem`.
+If test suites are enabled through `RunConfig.h`, `main` runs all selected suites and exits with status 0 if they pass, or 1 otherwise. Normal application startup is skipped in that case.
 
-**Currently, `main` does not yet call `analyzeFile`, `analyzeText`, or `batchProcess`.** Although it reads `filename`, it does not subsequently use it for analysis. The analysis flows below execute when a caller explicitly invokes these methods.
+Otherwise, `main` expects `<filename> [num_threads]`. It constructs `TextAnalysisSystem`, calls `analyzeFile(filename)` (which delegates to `analyzeText`), and prints `generateReport(results)` to standard output. It does not call `batchProcess` or save a report file in this path.
 
 ```mermaid
 flowchart TD
     A[main] --> B{Are tests enabled?}
     B -->|Yes| C[Run suites and return their status]
-    B -->|No| D[Read filename and numThreads]
-    D --> E[Construct TextAnalysisSystem]
-    E --> F[Create ThreadPool workers]
-    F --> G[Create the three analyzers through the factory]
-    G --> H[End of scope: destroy the system]
+    B -->|No| D{Filename supplied?}
+    D -->|No| E[Print usage and return 1]
+    D -->|Yes| F[Read filename and optional numThreads]
+    F --> G[Construct pool and three analyzers]
+    G --> H[analyzeFile: read file and call analyzeText]
+    H --> I{Is the results map empty?}
+    I -->|Yes| J[Return 1: analysis error already reported]
+    I -->|No| K[generateReport and print to standard output]
+    K --> L[Destroy system and return 0]
 ```
+
+Standard exceptions escaping argument conversion, construction, or report generation are caught by `main`, printed to standard error, and produce exit status 1. `analyzeFile` catches standard reading or analysis exceptions itself and returns an empty map. An empty input file is still analyzed normally and does not by itself produce an empty results map.
+
+The worker count defaults to `std::thread::hardware_concurrency()`. A count of zero is rejected by `ThreadPool`, including when that default returns zero.
 
 The constructor stores the analyzers in a `vector<unique_ptr<TextAnalyzer>>`, which owns those objects. The factory creates a word frequency analyzer, a readability analyzer, and a sentiment analyzer.
 
@@ -157,3 +165,19 @@ Tasks borrow the text and the analyzers. Therefore, `analyzeText` waits for acce
 `wait()` only waits; `get()` retrieves the result or rethrows its exception. After `get()` is called, that future is no longer valid, even if `get()` threw an exception. This explains the `future.valid()` check in the cleanup block.
 
 The caller must keep the system alive and must not modify the text during analysis. When `analyzeText` returns or propagates an exception, its accepted tasks are no longer using those borrowed objects.
+
+
+## 8. Report formatting
+
+`generateReport` formats existing results; it does not run analyzers or perform file I/O. `main` prints its returned string, while `batchProcess` writes it to a separate report file.
+
+- The English report starts with `Text Analysis Report`.
+- Sections follow the analyzer-name order of the results map, not task completion order.
+- Word frequencies are copied into an ordered map and listed alphabetically. An empty frequency map prints `No words found.`.
+- Readability includes all seven metrics. Average sentence length is measured in words; average word length is measured in syllables.
+- Sentiment is printed as a score in the range [-1, 1].
+- Floating-point values use two decimal places and the classic locale's decimal point.
+- An empty results map prints `No analysis results available.`. Missing analyzers are omitted; unknown names receive an unsupported-format message.
+- A recognized analyzer name with the wrong `std::any` payload type causes `std::bad_any_cast`.
+
+Batch processing scans one directory level with an exact, case-sensitive extension filter. It snapshots the input list before preparing the output directory. Each output name uses the input stem plus `_report.txt`; existing reports are overwritten. Non-standard exceptions propagate rather than being logged and skipped.
