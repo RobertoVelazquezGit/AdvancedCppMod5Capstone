@@ -136,4 +136,12 @@
       <Filter>Tests</Filter>
     </ClInclude>
   </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="tests\ProfilerTests.cpp">
+      <Filter>Tests</Filter>
+    </ClCompile>
+    <ClInclude Include="tests\ProfilerTests.h">
+      <Filter>Tests</Filter>
+    </ClInclude>
+  </ItemGroup>
 </Project>

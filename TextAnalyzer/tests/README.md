@@ -67,3 +67,39 @@ preparación y continuidad tras un fallo de escritura. Los errores provocados
 intencionadamente se muestran en stderr; no significan que el test haya fallado.
 Cada caso usa su propia carpeta temporal, eliminada al terminar. No requiere
 archivos del usuario. El formateador privado se comprueba mediante batchProcess.
+
+
+## Carga para profiling de TextAnalysisSystem
+
+`ProfilerTests.cpp` y `ProfilerTests.h` contienen una carga determinista que se
+selecciona mediante `PROFILER_RUN_TESTS` en `RunConfig.h`. Se deja activada con
+valor `1`; para volver al programa normal, cambia ese valor a `0` y recompila.
+Para perfilar solo esta carga, deja las otras suites desactivadas.
+
+Parámetros en `RunConfig.h`:
+
+| Macro | Valor inicial | Significado |
+|---|---:|---|
+| `PROFILER_TEXT_LINES` | 100000 | Líneas de 15 palabras y 3 frases |
+| `PROFILER_ITERATIONS` | 20 | Iteraciones después del calentamiento |
+| `PROFILER_THREADS` | 3 | Trabajadores del mismo TextAnalysisSystem |
+
+No requiere argumentos ni archivos. Genera el texto una vez en memoria, con
+sentimiento equilibrado y 4096 tokens numerados distintos como máximo.
+Reutiliza el sistema para una iteración de calentamiento y después repite
+`analyzeText` y `generateReport`, comprobando resultados incluso en Release.
+Los resultados de cada iteración se liberan antes de la siguiente; no se acumulan
+informes en memoria. Solo se imprimen mensajes de fase y un resumen con duración
+y bytes de informe consumidos. Un fallo devuelve 1, y el éxito devuelve 0.
+
+El tiempo mostrado incluye análisis, validación, formato y liberación de resultados
+de las iteraciones medidas. Excluye generar el texto, construir el sistema,
+calentar y destruir el sistema. Un profiler que capture todo el proceso también
+verá esas fases: los mensajes no delimitan automáticamente su captura.
+No se mide lectura/escritura de archivos ni `batchProcess`.
+
+Para aumentar la duración, aumenta primero `PROFILER_ITERATIONS`. Para estudiar
+el tamaño de entrada, cambia `PROFILER_TEXT_LINES`. Para comparar uno y tres
+trabajadores, conserva los otros parámetros y la configuración de compilación.
+La duración depende del equipo y de Debug/Release; no hay un umbral de tiempo
+que determine si la prueba pasa. Cambiar cualquier macro requiere recompilar.

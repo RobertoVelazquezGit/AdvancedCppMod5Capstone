@@ -34,6 +34,10 @@
 
 #include "FileHandling.h"
 #include "RunConfig.h"
+
+#if PROFILER_RUN_TESTS
+#include "tests/ProfilerTests.h"
+#endif
 #include "TextAnalyzer.h"
 #include "TextAnalysisSystem.h"
 
@@ -118,6 +122,10 @@ int main(int argc, char* argv[]) {
 #if TEXTANALYSISSYSTEM_RUN_TESTS
     testsSelected = true;
     failures += Tests::runTextAnalysisSystemTests();
+#endif
+#if PROFILER_RUN_TESTS
+    testsSelected = true;
+    failures += Tests::runProfilerTests();
 #endif
     if (testsSelected) {
         return failures == 0 ? 0 : 1;

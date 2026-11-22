@@ -1,0 +1,94 @@
+/** @file ProfilerTests.cpp
+ * @brief Repeatable CPU/allocation workload using the real three analyzers.
+ */
+#include "../RunConfig.h"
+#if PROFILER_RUN_TESTS
+#include "ProfilerTests.h"
+#include "../TextAnalysisSystem.h"
+#include "../ReadabilityAnalyzer.h"
+
+#include <chrono>
+#include <cstdint>
+#include <exception>
+#include <iostream>
+#include <stdexcept>
+#include <string>
+#include <unordered_map>
+
+namespace {
+    /** @brief Builds ASCII input once, with varied tokens and balanced sentiment.
+     * @details Every line has 15 words and 3 sentences. The numbered token cycles
+     * through 4096 values to exercise map allocation and report sorting too.
+     */
+    std::string makeProfilerText() {
+        std::string text;
+        text.reserve(static_cast<std::size_t>(PROFILER_TEXT_LINES) * 128);
+        for (int i = 0; i < PROFILER_TEXT_LINES; ++i) {
+            text += "Good excellent amazing research improves understanding. ";
+            text += "Bad terrible awful problems require investigation! ";
+            text += "Neutral item" + std::to_string(i % 4096) + " remains?\n";
+        }
+        return text;
+    }
+
+    /** @brief Checks concrete results without printing a large report. */
+    void validate(const std::map<std::string, std::any>& results) {
+        if (results.size() != 3) {
+            throw std::runtime_error("Expected three analyzer results");
+        }
+        const auto& counts = std::any_cast<const std::unordered_map<std::string, int>&>(
+            results.at("Word Frequency Analyzer"));
+        const auto& metrics = std::any_cast<const ReadabilityAnalyzer::ReadabilityMetrics&>(
+            results.at("Readability Analyzer"));
+        const double sentiment = std::any_cast<double>(results.at("Sentiment Analyzer"));
+        if (counts.at("good") != PROFILER_TEXT_LINES ||
+            counts.at("awful") != PROFILER_TEXT_LINES ||
+            metrics.totalWords != PROFILER_TEXT_LINES * 15 ||
+            metrics.totalSentences != PROFILER_TEXT_LINES * 3 || sentiment != 0.0) {
+            throw std::runtime_error("Unexpected profiling workload results");
+        }
+    }
+}
+
+int Tests::runProfilerTests() {
+    try {
+        const std::string text = makeProfilerText();
+        TextAnalysisSystem system(PROFILER_THREADS);
+        std::cout << "Profiler workload: " << text.size() << " bytes, "
+                  << PROFILER_TEXT_LINES * 15 << " words, " << PROFILER_THREADS
+                  << " workers, " << PROFILER_ITERATIONS << " iterations\n"
+                  << "Warm-up..." << std::endl;
+        {
+            const auto results = system.analyzeText(text);
+            validate(results);
+            if (system.generateReport(results).empty()) {
+                throw std::runtime_error("Empty warm-up report");
+            }
+        }
+        std::cout << "Measured workload starting..." << std::endl;
+        std::uint64_t reportBytes = 0;
+        const auto start = std::chrono::steady_clock::now();
+        for (int i = 0; i < PROFILER_ITERATIONS; ++i) {
+            const auto results = system.analyzeText(text);
+            validate(results);
+            const auto report = system.generateReport(results);
+            if (report.empty()) {
+                throw std::runtime_error("Empty report");
+            }
+            reportBytes += static_cast<std::uint64_t>(report.size());
+        }
+        const double seconds = std::chrono::duration<double>(
+            std::chrono::steady_clock::now() - start).count();
+        std::cout << "Profiler workload passed. Elapsed: " << seconds
+                  << " s; report bytes consumed: " << reportBytes << '\n';
+        return 0;
+    }
+    catch (const std::exception& error) {
+        std::cerr << "Profiler workload failed: " << error.what() << '\n';
+    }
+    catch (...) {
+        std::cerr << "Profiler workload failed: unknown exception\n";
+    }
+    return 1;
+}
+#endif

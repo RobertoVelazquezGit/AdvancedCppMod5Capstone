@@ -170,4 +170,8 @@
     <ClCompile Include="tests\TextAnalysisSystemTests.cpp" />
     <ClInclude Include="tests\TextAnalysisSystemTests.h" />
   </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="tests\ProfilerTests.cpp" />
+    <ClInclude Include="tests\ProfilerTests.h" />
+  </ItemGroup>
 </Project>
