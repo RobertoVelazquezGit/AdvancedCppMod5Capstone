@@ -22,6 +22,14 @@ namespace {
      */
     std::string makeProfilerText() {
         std::string text;
+        /**
+         * @brief Preallocates capacity without changing the string's size.
+         * @details reserve() does not impose a maximum length. If later appends
+         * exceed the available capacity, std::string can allocate a larger buffer
+         * automatically, provided the allocation succeeds and max_size() is not
+         * exceeded. The 128 characters per line are only an estimate; a low
+         * estimate may cause additional reallocations, but does not truncate text.
+         */
         text.reserve(static_cast<std::size_t>(PROFILER_TEXT_LINES) * 128);
         for (int i = 0; i < PROFILER_TEXT_LINES; ++i) {
             text += "Good excellent amazing research improves understanding. ";
