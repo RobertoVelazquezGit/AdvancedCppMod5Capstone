@@ -74,6 +74,20 @@ int Tests::runProfilerTests() {
             }
         }
         std::cout << "Measured workload starting..." << std::endl;
+        /**
+         * @brief Counts report bytes accumulated across all measured iterations.
+         * @details std::uint64_t provides an unsigned, exactly 64-bit counter,
+         * leaving room for larger workloads. With MSVC, int and long int are
+         * both 32-bit signed types, even in x64 builds, and can hold at most
+         * 2,147,483,647. The current default workload fits in int, but increasing
+         * the workload could exceed that limit.
+         *
+         * std::string::size() returns std::size_t, which would also be a natural
+         * choice. Using std::uint64_t keeps this accumulator 64-bit in both
+         * Win32 and x64 builds. The cast below converts each report size to the
+         * accumulator's type before addition. This provides more headroom,
+         * not an unlimited counter or automatic overflow detection.
+         */
         std::uint64_t reportBytes = 0;
         const auto start = std::chrono::steady_clock::now();
         for (int i = 0; i < PROFILER_ITERATIONS; ++i) {
