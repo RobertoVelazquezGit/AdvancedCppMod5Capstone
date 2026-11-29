@@ -7,6 +7,7 @@ var namespaces_dup =
       [ "validate", "namespaceanonymous__namespace_02_profiler_tests_8cpp_03.html#aa409ac059d181818e0758edb6449da53", null ]
     ] ],
     [ "anonymous_namespace{ReadabilityAnalyzerTests.cpp}", "namespaceanonymous__namespace_02_readability_analyzer_tests_8cpp_03.html", [
+      [ "Metrics", "namespaceanonymous__namespace_02_readability_analyzer_tests_8cpp_03.html#ac5bc1f381cc50922e1076bed443c14c3", null ],
       [ "check", "namespaceanonymous__namespace_02_readability_analyzer_tests_8cpp_03.html#a56f1fbe7823c9e52c1c00cd922bde57b", null ],
       [ "checkNear", "namespaceanonymous__namespace_02_readability_analyzer_tests_8cpp_03.html#a67ee8ed865761e9d0314957bd0120a70", null ]
     ] ],
@@ -20,6 +21,7 @@ var namespaces_dup =
       [ "check", "namespaceanonymous__namespace_02_thread_pool_tests_8cpp_03.html#a4e2fcf1ad679d7e615504b90510dfad0", null ]
     ] ],
     [ "anonymous_namespace{WordFrequencyAnalyzerTest.cpp}", "namespaceanonymous__namespace_02_word_frequency_analyzer_test_8cpp_03.html", [
+      [ "Counts", "namespaceanonymous__namespace_02_word_frequency_analyzer_test_8cpp_03.html#ad23ede02e61c190d0bebddca62830c61", null ],
       [ "check", "namespaceanonymous__namespace_02_word_frequency_analyzer_test_8cpp_03.html#acf367edf71f1e24950408fad465de4ea", null ]
     ] ],
     [ "FileHandling", "namespace_file_handling.html", [

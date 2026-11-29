@@ -25,10 +25,10 @@
 var NAVTREE =
 [
   [ "TextAnalyzer", "index.html", [
-    [ "Architecture", "index.html#autotoc_md21", null ],
-    [ "Running the application and tests", "index.html#autotoc_md22", null ],
-    [ "CPU profiling report", "index.html#autotoc_md23", null ],
-    [ "Regenerating this documentation", "index.html#autotoc_md24", null ],
+    [ "Architecture", "index.html#autotoc_md22", null ],
+    [ "Running the application and tests", "index.html#autotoc_md23", null ],
+    [ "CPU profiling report", "index.html#autotoc_md24", null ],
+    [ "Regenerating this documentation", "index.html#autotoc_md25", null ],
     [ "TextAnalysisSystem Flow", "md_doc_2_text_analysis_system__flow.html", [
       [ "1. What <span class=\"tt\">main</span> currently executes", "md_doc_2_text_analysis_system__flow.html#autotoc_md1", null ],
       [ "2. Batch processing flow", "md_doc_2_text_analysis_system__flow.html#autotoc_md2", null ],
@@ -40,25 +40,27 @@ var NAVTREE =
       [ "5. What parallelism means here", "md_doc_2_text_analysis_system__flow.html#autotoc_md7", null ],
       [ "6. Types flowing through the system", "md_doc_2_text_analysis_system__flow.html#autotoc_md8", null ],
       [ "7. Data lifetime and exceptions", "md_doc_2_text_analysis_system__flow.html#autotoc_md9", null ],
-      [ "8. Report formatting", "md_doc_2_text_analysis_system__flow.html#autotoc_md10", null ]
+      [ "8. Report formatting", "md_doc_2_text_analysis_system__flow.html#autotoc_md10", null ],
+      [ "9. Profiling workload flow", "md_doc_2_text_analysis_system__flow.html#autotoc_md11", null ]
     ] ],
     [ "TextAnalyzer CPU Profile — Release x64", "textanalyzer_cpu_release_x64.html", [
-      [ "Summary", "textanalyzer_cpu_release_x64.html#autotoc_md11", null ],
-      [ "Capture and workload", "textanalyzer_cpu_release_x64.html#autotoc_md12", null ],
-      [ "How to interpret the percentages", "textanalyzer_cpu_release_x64.html#autotoc_md13", null ],
-      [ "Results", "textanalyzer_cpu_release_x64.html#autotoc_md14", [
-        [ "Formatted extraction", "textanalyzer_cpu_release_x64.html#autotoc_md15", null ],
-        [ "Resolved library functions", "textanalyzer_cpu_release_x64.html#autotoc_md16", null ],
-        [ "Readability analysis", "textanalyzer_cpu_release_x64.html#autotoc_md17", null ]
+      [ "Summary", "textanalyzer_cpu_release_x64.html#autotoc_md12", null ],
+      [ "Capture and workload", "textanalyzer_cpu_release_x64.html#autotoc_md13", null ],
+      [ "How to interpret the percentages", "textanalyzer_cpu_release_x64.html#autotoc_md14", null ],
+      [ "Results", "textanalyzer_cpu_release_x64.html#autotoc_md15", [
+        [ "Formatted extraction", "textanalyzer_cpu_release_x64.html#autotoc_md16", null ],
+        [ "Resolved library functions", "textanalyzer_cpu_release_x64.html#autotoc_md17", null ],
+        [ "Readability analysis", "textanalyzer_cpu_release_x64.html#autotoc_md18", null ]
       ] ],
-      [ "Conclusions and proposed experiments", "textanalyzer_cpu_release_x64.html#autotoc_md18", null ],
-      [ "Doxygen integration", "textanalyzer_cpu_release_x64.html#autotoc_md19", null ]
+      [ "Conclusions and proposed experiments", "textanalyzer_cpu_release_x64.html#autotoc_md19", null ],
+      [ "Doxygen integration", "textanalyzer_cpu_release_x64.html#autotoc_md20", null ]
     ] ],
     [ "Namespaces", "namespaces.html", [
       [ "Namespace List", "namespaces.html", "namespaces_dup" ],
       [ "Namespace Members", "namespacemembers.html", [
         [ "All", "namespacemembers.html", null ],
-        [ "Functions", "namespacemembers_func.html", null ]
+        [ "Functions", "namespacemembers_func.html", null ],
+        [ "Typedefs", "namespacemembers_type.html", null ]
       ] ]
     ] ],
     [ "Classes", "annotated.html", [
@@ -79,7 +81,8 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"_factory_analyzer_8cpp.html"
+"_factory_analyzer_8cpp.html",
+"textanalyzer_cpu_release_x64.html#autotoc_md15"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

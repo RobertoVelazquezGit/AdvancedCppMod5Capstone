@@ -119,11 +119,11 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('textanalyzer_c
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_doc_2_text_analyzer___c_p_u___release__x64"></a></p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
 Summary</h1>
 <p>The CPU Usage capture identifies formatted word extraction (<span class="tt">stream &gt;&gt; word</span>) as the dominant CPU cost of this workload. <span class="tt">std::operator&gt;&gt;</span> accounts for 90.40% of the process CPU samples, including its callees. Internal stream preparation and locale-related synchronization account for a substantial part of that cost. These observations identify candidates for experiments; they do not establish a speedup or quantify time spent waiting for locks.</p>
 <p>No production algorithms were changed as part of this analysis.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
 Capture and workload</h1>
 <ul>
 <li>Analysis date: 29 November 2026.</li>
@@ -152,7 +152,7 @@ Capture and workload</h1>
 </table>
 <p>The workload generates 1,500,000 words in memory, with three sentences per line, balanced sentiment, and up to 4096 numbered tokens. One <a class="el" href="class_text_analysis_system.html" title="Owns a thread pool and the frequency, readability, and sentiment analyzers.">TextAnalysisSystem</a> is reused for a warm-up iteration and 20 further iterations. Each iteration calls <a class="el" href="class_text_analysis_system.html#a70070626d999ac43b1113c605177dae6" title="Submits all analyzers to the thread pool and collects their results.">TextAnalysisSystem::analyzeText()</a>, validates the results, and calls <a class="el" href="class_text_analysis_system.html#a5cbdfc30b8ece6dd7a94212989b8080f" title="Formats available analysis results into an English text report.">TextAnalysisSystem::generateReport()</a>. Reports are consumed through their sizes rather than printed in full. Iteration results are released between iterations.</p>
 <p>The test's printed elapsed time excludes text construction, system construction, warm-up, and system destruction. A full-process profiler capture also includes those phases. The timeline duration must not be substituted for the test's timed loop. File I/O and batchProcess are not exercised by this workload.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md14"></a>
 How to interpret the percentages</h1>
 <p>The timeline labelled <b>CPU (% of all processors)</b> measures process CPU use relative to the combined capacity of the machine's logical processors.</p>
 <p>The function table instead distributes the captured process CPU work:</p>
@@ -164,7 +164,7 @@ How to interpret the percentages</h1>
 <li>CPU work across multiple threads is not elapsed wall-clock time.</li>
 </ul>
 <p>For example, <span class="tt">25797 / 69688 * 100</span> is approximately 37.02%. This means that readability analysis and its callees account for that share of process CPU work; it does not mean 37.02% utilization of the entire computer.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md14"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md15"></a>
 Results</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -181,7 +181,7 @@ Results</h1>
 <td class="markdownTableBodyNone"><span class="tt">std::use_facet&lt;std::ctype&lt;char&gt;&gt;</span>  </td><td class="markdownTableBodyRight">20388  </td><td class="markdownTableBodyRight">29.26%  </td><td class="markdownTableBodyRight">0.67%  </td></tr>
 </table>
 <p>Most analyzer cost is therefore attributed to called code rather than the analyzer function bodies themselves. The three analyzer totals are similar, with readability accounting for the largest share.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md15"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md16"></a>
 Formatted extraction</h2>
 <p>The Caller/Callee view for <span class="tt">std::operator&gt;&gt;</span> attributes the following contributions to its callers, as percentages of the whole process CPU total:</p>
 <table class="markdownTable">
@@ -195,7 +195,7 @@ Formatted extraction</h2>
 <td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_sentiment_analyzer.html#aa265de8e2573e5bf0fae1524b3782931" title="Computes the normalized sentiment score of the supplied text.">SentimentAnalyzer::analyze</a></span>  </td><td class="markdownTableBodyRight">19729  </td><td class="markdownTableBodyRight">28.31%  </td></tr>
 </table>
 <p>Together these account for approximately 90.40%, allowing for rounding. The optimized source view attributes 43.48% to the stream sentry construction line and 42.32% to the line involving <span class="tt">getloc()</span> and <span class="tt">use_facet</span>. These are inclusive line attributions, not additional independent costs.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md16"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md17"></a>
 Resolved library functions</h2>
 <p>After enabling Microsoft Symbol Servers and searching all module symbols, previously unnamed <span class="tt">msvcp140</span> addresses were resolved:</p>
 <table class="markdownTable">
@@ -213,7 +213,7 @@ Resolved library functions</h2>
 <p><span class="tt">_Ipfx</span> belongs to stream input preparation. The <span class="tt">_Lockit</span> Caller/Callee view shows <span class="tt">std::use_facet&lt;std::ctype&lt;char&gt;&gt;</span> as its caller, accounting for all 14087 units (20.21%) attributed to that constructor in this view. The displayed runtime source acquires an internal library lock.</p>
 <p>This supports investigating locale and stream synchronization overhead. It does <b>not</b> prove that 20.21% of elapsed time was spent blocked, nor establish the amount of contention among the three workers. CPU sampling does not directly measure off-CPU waiting. The view's "Bottom of call stack" means no deeper calls are displayed there; it is not proof that the implementation calls nothing.</p>
 <p>The 20.09% source attribution beside a closing brace is a mapping artifact of optimized code, not work performed by the brace. Some <span class="tt">ucrtbase.dll</span> addresses remain unresolved, so the library-level breakdown is not complete.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md17"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md18"></a>
 Readability analysis</h2>
 <p>The source view attributes these process CPU shares to the following lines:</p>
 <table class="markdownTable">
@@ -229,7 +229,7 @@ Readability analysis</h2>
 <td class="markdownTableBodyNone"><span class="tt">countSentences(text)</span>  </td><td class="markdownTableBodyRight">0.60%  </td></tr>
 </table>
 <p>These approximately account for the function's 37.02% total. Small differences from function-level values can result from rounding and optimized source mapping. Readability currently extracts words once to count them and again to count syllables.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md18"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
 Conclusions and proposed experiments</h1>
 <ol type="1">
 <li><b>Prioritize formatted token extraction.</b> Its inclusive CPU share is the strongest observed hotspot. Any alternative must preserve existing handling of whitespace, punctuation, case normalization, and analysis results.</li>
@@ -239,7 +239,7 @@ Conclusions and proposed experiments</h1>
 <li><b>Use this capture as a baseline.</b> Change one factor at a time, run correctness tests, and compare repeated measurements. Do not derive a predicted speedup directly from inclusive CPU percentages.</li>
 </ol>
 <p>The report describes this synthetic in-memory workload only. It does not establish file-processing throughput, performance for all vocabularies or text sizes, or scaling on other machines. Sampling, inlining, unresolved external frames, and run-to-run variation limit the precision of individual attributions.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md20"></a>
 Doxygen integration</h1>
 <p>This Markdown file defines the stable Doxygen page identifier <span class="tt">textanalyzer_cpu_release_x64</span>. Reference it from a C++ documentation comment:</p>
 <div class="fragment"><div class="line"></div>

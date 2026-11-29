@@ -1,7 +1,4 @@
 var searchData=
 [
-  ['what_20main_20currently_20executes_0',['1. What &lt;span class=&quot;tt&quot;&gt;main&lt;/span&gt; currently executes',['../md_doc_2_text_analysis_system__flow.html#autotoc_md1',1,'']]],
-  ['what_20parallelism_20means_20here_1',['5. What parallelism means here',['../md_doc_2_text_analysis_system__flow.html#autotoc_md7',1,'']]],
-  ['workers_20and_20futures_2',['4. Sequence diagram: tasks, workers, and futures',['../md_doc_2_text_analysis_system__flow.html#autotoc_md6',1,'']]],
-  ['workload_3',['Capture and workload',['../textanalyzer_cpu_release_x64.html#autotoc_md12',1,'']]]
+  ['una_20prueba_20a_20filehandling_0',['AÃ±adir una prueba a FileHandling',['../dir_59425e443f801f1f2fd8bbe4959a3ccf.html#autotoc_md28',1,'']]]
 ];

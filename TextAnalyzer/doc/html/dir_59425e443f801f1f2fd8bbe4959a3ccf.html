@@ -155,9 +155,9 @@ Files</h2></td></tr>
 <tr class="memdesc:_word_frequency_analyzer_test_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Declares the optional word frequency test suite. <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><h1 class="doxsection"><a class="anchor" id="autotoc_md25"></a>
+<div class="textblock"><h1 class="doxsection"><a class="anchor" id="autotoc_md26"></a>
 Pruebas de TextAnalyzer sin frameworks</h1>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md26"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md27"></a>
 Ejecutar</h1>
 <ol type="1">
 <li>Abre <span class="tt"><a class="el" href="_run_config_8h_source.html">RunConfig.h</a></span> y deja <span class="tt">FILE_HANDLING_RUN_TESTS</span> en <span class="tt">1</span>.</li>
@@ -167,11 +167,11 @@ Ejecutar</h1>
 </ol>
 <p>Para volver a la aplicaciÃ³n, desactiva todas las suites (valor <span class="tt">0</span>) y recompila. El main ejecuta la aplicaciÃ³n cuando no hay ninguna suite seleccionada. Cambiar una macro requiere recompilar. Se utiliza <span class="tt">#if</span>, por lo que el valor <span class="tt">0</span> desactiva las pruebas.</p>
 <p>El programa devuelve <span class="tt">0</span> si todas las pruebas pasan y <span class="tt">1</span> si alguna falla, incluidos los errores de preparaciÃ³n o limpieza. Las comprobaciones siguen activas en Release. No se necesitan archivos de entrada ni argumentos.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md27"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md28"></a>
 AÃ±adir una prueba a FileHandling</h1>
 <p>En <span class="tt"><a class="el" href="_file_handling_tests_8cpp.html" title="Implements isolated filesystem tests enabled by FILE_HANDLING_RUN_TESTS.">FileHandlingTests.cpp</a></span>, aÃ±ade una funciÃ³n que reciba <span class="tt">const fs::path&amp; directory</span> y regÃ­strala en la tabla <span class="tt">cases</span>. Usa <span class="tt">check</span> para comprobar resultados y <span class="tt">expectThrows</span> para comprobar excepciones. Cada caso recibe una carpeta vacÃ­a. No uses rutas externas a esa carpeta. MantÃ©n los comentarios Doxygen en inglÃ©s.</p>
 <p>Las pruebas verifican lectura y escritura de texto, sobrescritura, archivos vacÃ­os, errores de apertura, directorios vacÃ­os o inexistentes y selecciÃ³n por extensiÃ³n (incluida la extensiÃ³n vacÃ­a). El filtrado comprueba que no se incluyen subdirectorios ni archivos anidados. Las listas se ordenan antes de compararlas. No se simulan fallos de disco, permisos ni enlaces simbÃ³licos.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md28"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md29"></a>
 AÃ±adir pruebas de otra clase</h1>
 <ol type="1">
 <li>AÃ±ade <span class="tt">OtraClaseTests.h</span> y <span class="tt">OtraClaseTests.cpp</span> al proyecto.</li>
@@ -187,10 +187,10 @@ AÃ±adir pruebas de otra clase</h1>
 </div><!-- fragment --><p>En el nuevo <span class="tt">.cpp</span> de pruebas incluye <span class="tt">../RunConfig.h</span> y protege la implementaciÃ³n con su propio <span class="tt">#if OTRA_CLASE_RUN_TESTS</span>, igual que <a class="el" href="namespace_file_handling.html" title="File reading, writing, and listing operations.">FileHandling</a>.</p>
 <p>El main contiene llamadas a suites. Cada suite mantiene sus casos en su propio archivo. Para ejecutar solo una suite, activa Ãºnicamente su macro. Puedes activar varias a la vez; el cÃ³digo de salida conserva los fallos de cualquiera. No aÃ±adas otro main ni incluyas archivos <span class="tt">.cpp</span> desde otros archivos.</p>
 <p><span class="tt"><a class="el" href="_run_config_8h_source.html">RunConfig.h</a></span> admite tambiÃ©n una definiciÃ³n externa de la macro, gracias a <span class="tt">#ifndef</span>; normalmente basta con editar su valor predeterminado.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md29"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md30"></a>
 TextAnalysisSystem: prueba de integración</h1>
 <p>Activa <span class="tt">TEXTANALYSISSYSTEM_RUN_TESTS</span> en <span class="tt"><a class="el" href="_run_config_8h_source.html">RunConfig.h</a></span> (se deja en <span class="tt">1</span>) y compila y ejecuta sin argumentos. Resumen esperado: <span class="tt">8 passed, 0 failed</span>. Comprueba texto con uno y tres trabajadores, llamadas repetidas, tipos y valores de los tres analizadores, archivos reales y vacíos, y recuperación tras un archivo inexistente. El lote comprueba informes, orden de palabras, formato numérico, filtrado, no recursión, sobrescritura, ausencia de coincidencias, errores de preparación y continuidad tras un fallo de escritura. Los errores provocados intencionadamente se muestran en stderr; no significan que el test haya fallado. Cada caso usa su propia carpeta temporal, eliminada al terminar. No requiere archivos del usuario. El formateador privado se comprueba mediante batchProcess.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md30"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md31"></a>
 Carga para profiling de TextAnalysisSystem</h1>
 <p><span class="tt"><a class="el" href="_profiler_tests_8cpp.html" title="Repeatable CPU/allocation workload using the real three analyzers.">ProfilerTests.cpp</a></span> y <span class="tt"><a class="el" href="_profiler_tests_8h.html" title="Declares the optional deterministic TextAnalysisSystem profiling workload.">ProfilerTests.h</a></span> contienen una carga determinista que se selecciona mediante <span class="tt">PROFILER_RUN_TESTS</span> en <span class="tt"><a class="el" href="_run_config_8h_source.html">RunConfig.h</a></span>. Se deja activada con valor <span class="tt">1</span>; para volver al programa normal, cambia ese valor a <span class="tt">0</span> y recompila. Para perfilar solo esta carga, deja las otras suites desactivadas.</p>
 <p>Parámetros en <span class="tt"><a class="el" href="_run_config_8h_source.html">RunConfig.h</a></span>:</p>

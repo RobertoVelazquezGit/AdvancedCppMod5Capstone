@@ -120,7 +120,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md__r_e_a_d_m_e"></a></p>
 <p><a class="el" href="class_text_analyzer.html" title="Abstract base class for text analysis algorithms.">TextAnalyzer</a> is a C++ application that analyzes word frequency, readability, and sentiment. <a class="el" href="class_text_analysis_system.html" title="Owns a thread pool and the frequency, readability, and sentiment analyzers.">TextAnalysisSystem</a> owns the three analyzers and submits their work to <a class="el" href="class_thread_pool.html" title="Executes queued tasks on a fixed number of worker threads.">ThreadPool</a>, collecting typed results in <span class="tt">std::any</span> and generating an English report.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md21"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md22"></a>
 Architecture</h1>
 <ul>
 <li><a class="el" href="class_text_analysis_system.html" title="Owns a thread pool and the frequency, readability, and sentiment analyzers.">TextAnalysisSystem</a> coordinates text/file analysis and batch reports.</li>
@@ -133,18 +133,18 @@ Architecture</h1>
 <li><a class="el" href="namespace_file_handling.html" title="File reading, writing, and listing operations.">FileHandling</a> provides file reading, writing, and directory listing.</li>
 </ul>
 <p>See <a class="el" href="md_doc_2_text_analysis_system__flow.html" title="TextAnalysisSystem Flow">the execution flow</a> for task submission, futures, exception handling, and object lifetimes. Its Mermaid diagrams are intended for a Mermaid-capable Markdown viewer; the accompanying prose remains available in Doxygen. Doxygen's structural diagrams use Graphviz.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md22"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md23"></a>
 Running the application and tests</h1>
 <p>Build the Visual Studio project using its selected configuration. With all test switches in <span class="tt"><a class="el" href="_run_config_8h_source.html">RunConfig.h</a></span> set to zero, the command line is:</p>
 <div class="fragment"><div class="line">TextAnalyzer.exe &lt;filename&gt; [num_threads]</div>
 </div><!-- fragment --><p>The program analyzes the file and prints a report. Optional suites are selected at compile time through <span class="tt"><a class="el" href="_run_config_8h_source.html">RunConfig.h</a></span>; rebuild after changing a switch. When any suite is enabled, main executes selected suites instead of normal startup. See <a class="el" href="dir_59425e443f801f1f2fd8bbe4959a3ccf.html" title="C:/Dev/curso2526/AdvancedCpp/Mod5Capstone/TextAnalyzer/tests/README.md">the test guide</a>.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md23"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md24"></a>
 CPU profiling report</h1>
 <p><a class="el" href="textanalyzer_cpu_release_x64.html" title="TextAnalyzer CPU Profile — Release x64">Release x64 CPU profiling report</a> documents our Visual Studio CPU Usage baseline, the measured workload, interpretation of Total/Self CPU, stream and locale hotspots, limitations, and proposed experiments.</p>
 <p>The report uses the stable Doxygen page identifier <span class="tt">textanalyzer_cpu_release_x64</span>. It is included as a related page and can also be referenced in source comments:</p>
 <div class="fragment"><div class="line"></div>
 </div><!-- fragment --><p>The original <span class="tt">doc/TextAnalyzer_CPU_Release_x64.diagsession</span> is a separate Visual Studio capture. Open it in Visual Studio; Doxygen does not convert or embed it. The profiling workload is selected with <span class="tt">PROFILER_RUN_TESTS</span>. Use Release x64 for performance measurements and keep matching executable/PDB files.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md24"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md25"></a>
 Regenerating this documentation</h1>
 <p>Requires Doxygen and Graphviz (<span class="tt">dot</span>) on PATH. From the project directory:</p>
 <div class="fragment"><div class="line">doxygen Doxyfile</div>

@@ -1,9 +1,12 @@
 var searchData=
 [
-  ['second_20loop_3a_20collect_20results_0',['Second loop: collect results',['../md_doc_2_text_analysis_system__flow.html#autotoc_md5',1,'']]],
-  ['sequence_20diagram_3a_20tasks_20workers_20and_20futures_1',['4. Sequence diagram: tasks, workers, and futures',['../md_doc_2_text_analysis_system__flow.html#autotoc_md6',1,'']]],
-  ['sin_20frameworks_2',['Pruebas de TextAnalyzer sin frameworks',['../dir_59425e443f801f1f2fd8bbe4959a3ccf.html#autotoc_md25',1,'']]],
-  ['submit_20tasks_3',['First loop: submit tasks',['../md_doc_2_text_analysis_system__flow.html#autotoc_md4',1,'']]],
-  ['summary_4',['Summary',['../textanalyzer_cpu_release_x64.html#autotoc_md11',1,'']]],
-  ['system_5',['6. Types flowing through the system',['../md_doc_2_text_analysis_system__flow.html#autotoc_md8',1,'']]]
+  ['readability_20analysis_0',['Readability analysis',['../textanalyzer_cpu_release_x64.html#autotoc_md18',1,'']]],
+  ['regenerating_20this_20documentation_1',['Regenerating this documentation',['../index.html#autotoc_md25',1,'']]],
+  ['release_20x64_2',['TextAnalyzer CPU Profile — Release x64',['../textanalyzer_cpu_release_x64.html',1,'']]],
+  ['report_3',['CPU profiling report',['../index.html#autotoc_md24',1,'']]],
+  ['report_20formatting_4',['8. Report formatting',['../md_doc_2_text_analysis_system__flow.html#autotoc_md10',1,'']]],
+  ['resolved_20library_20functions_5',['Resolved library functions',['../textanalyzer_cpu_release_x64.html#autotoc_md17',1,'']]],
+  ['results_6',['Results',['../textanalyzer_cpu_release_x64.html#autotoc_md15',1,'']]],
+  ['results_7',['Second loop: collect results',['../md_doc_2_text_analysis_system__flow.html#autotoc_md5',1,'']]],
+  ['running_20the_20application_20and_20tests_8',['Running the application and tests',['../index.html#autotoc_md23',1,'']]]
 ];

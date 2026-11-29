@@ -1,13 +1,8 @@
 var searchData=
 [
-  ['filehandling_0',['AÃ±adir una prueba a FileHandling',['../dir_59425e443f801f1f2fd8bbe4959a3ccf.html#autotoc_md27',1,'']]],
-  ['first_20loop_3a_20submit_20tasks_1',['First loop: submit tasks',['../md_doc_2_text_analysis_system__flow.html#autotoc_md4',1,'']]],
-  ['flow_2',['TextAnalysisSystem Flow',['../md_doc_2_text_analysis_system__flow.html',1,'']]],
-  ['flow_3',['2. Batch processing flow',['../md_doc_2_text_analysis_system__flow.html#autotoc_md2',1,'']]],
-  ['flowing_20through_20the_20system_4',['6. Types flowing through the system',['../md_doc_2_text_analysis_system__flow.html#autotoc_md8',1,'']]],
-  ['formatted_20extraction_5',['Formatted extraction',['../textanalyzer_cpu_release_x64.html#autotoc_md15',1,'']]],
-  ['formatting_6',['8. Report formatting',['../md_doc_2_text_analysis_system__flow.html#autotoc_md10',1,'']]],
-  ['frameworks_7',['Pruebas de TextAnalyzer sin frameworks',['../dir_59425e443f801f1f2fd8bbe4959a3ccf.html#autotoc_md25',1,'']]],
-  ['functions_8',['Resolved library functions',['../textanalyzer_cpu_release_x64.html#autotoc_md16',1,'']]],
-  ['futures_9',['4. Sequence diagram: tasks, workers, and futures',['../md_doc_2_text_analysis_system__flow.html#autotoc_md6',1,'']]]
+  ['ejecutar_0',['Ejecutar',['../dir_59425e443f801f1f2fd8bbe4959a3ccf.html#autotoc_md27',1,'']]],
+  ['exceptions_1',['7. Data lifetime and exceptions',['../md_doc_2_text_analysis_system__flow.html#autotoc_md9',1,'']]],
+  ['executes_2',['1. What &lt;span class=&quot;tt&quot;&gt;main&lt;/span&gt; currently executes',['../md_doc_2_text_analysis_system__flow.html#autotoc_md1',1,'']]],
+  ['experiments_3',['Conclusions and proposed experiments',['../textanalyzer_cpu_release_x64.html#autotoc_md19',1,'']]],
+  ['extraction_4',['Formatted extraction',['../textanalyzer_cpu_release_x64.html#autotoc_md16',1,'']]]
 ];

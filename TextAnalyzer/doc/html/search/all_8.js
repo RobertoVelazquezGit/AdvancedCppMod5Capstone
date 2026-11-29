@@ -1,30 +1,4 @@
 var searchData=
 [
-  ['aã±adir_20pruebas_20de_20otra_20clase_0',['AÃ±adir pruebas de otra clase',['../dir_59425e443f801f1f2fd8bbe4959a3ccf.html#autotoc_md28',1,'']]],
-  ['aã±adir_20una_20prueba_20a_20filehandling_1',['AÃ±adir una prueba a FileHandling',['../dir_59425e443f801f1f2fd8bbe4959a3ccf.html#autotoc_md27',1,'']]],
-  ['a_20filehandling_2',['AÃ±adir una prueba a FileHandling',['../dir_59425e443f801f1f2fd8bbe4959a3ccf.html#autotoc_md27',1,'']]],
-  ['analysis_3',['Readability analysis',['../textanalyzer_cpu_release_x64.html#autotoc_md17',1,'']]],
-  ['analysisengine_4',['AnalysisEngine',['../class_analysis_engine.html',1,'']]],
-  ['analyze_5',['analyze',['../class_analysis_engine.html#ab52792be8ec8705afbfe28237fad1625',1,'AnalysisEngine::analyze()'],['../class_readability_analyzer.html#a902d8a2c976d4efeb030e8057f57cc92',1,'ReadabilityAnalyzer::analyze()'],['../class_sentiment_analyzer.html#aa265de8e2573e5bf0fae1524b3782931',1,'SentimentAnalyzer::analyze()'],['../classanonymous__namespace_02_factory_analyzer_tests_8cpp_03_1_1_tracking_analyzer.html#ad39345f9c09d30e6fe03ea6e256b5620',1,'anonymous_namespace{FactoryAnalyzerTests.cpp}::TrackingAnalyzer::analyze()'],['../class_text_analyzer.html#ae59b3d9804ab5af9dbd6c8ca0b0e0f36',1,'TextAnalyzer::analyze()'],['../class_word_frequency_analyzer.html#a4298f60513e44191d1ecacca46c5bdf0',1,'WordFrequencyAnalyzer::analyze()']]],
-  ['analyzefile_6',['analyzeFile',['../class_text_analysis_system.html#a5341b67adc778063a6a993c4abe9f0fd',1,'TextAnalysisSystem']]],
-  ['analyzerfactory_7',['AnalyzerFactory',['../class_analyzer_factory.html',1,'']]],
-  ['analyzers_8',['analyzers',['../class_text_analysis_system.html#a4169d8cbf46e957b4dd8c96ff8570efb',1,'TextAnalysisSystem']]],
-  ['analyzetext_9',['analyzeText',['../md_doc_2_text_analysis_system__flow.html#autotoc_md3',1,'3. The two loops in &lt;span class=&quot;tt&quot;&gt;analyzeText&lt;/span&gt;'],['../class_text_analysis_system.html#a70070626d999ac43b1113c605177dae6',1,'TextAnalysisSystem::analyzeText()']]],
-  ['and_20exceptions_10',['7. Data lifetime and exceptions',['../md_doc_2_text_analysis_system__flow.html#autotoc_md9',1,'']]],
-  ['and_20futures_11',['4. Sequence diagram: tasks, workers, and futures',['../md_doc_2_text_analysis_system__flow.html#autotoc_md6',1,'']]],
-  ['and_20proposed_20experiments_12',['Conclusions and proposed experiments',['../textanalyzer_cpu_release_x64.html#autotoc_md18',1,'']]],
-  ['and_20tests_13',['Running the application and tests',['../index.html#autotoc_md22',1,'']]],
-  ['and_20workload_14',['Capture and workload',['../textanalyzer_cpu_release_x64.html#autotoc_md12',1,'']]],
-  ['anonymous_5fnamespace_7bfactoryanalyzertests_2ecpp_7d_15',['anonymous_namespace{FactoryAnalyzerTests.cpp}',['../namespaceanonymous__namespace_02_factory_analyzer_tests_8cpp_03.html',1,'']]],
-  ['anonymous_5fnamespace_7bfilehandlingtests_2ecpp_7d_16',['anonymous_namespace{FileHandlingTests.cpp}',['../namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html',1,'']]],
-  ['anonymous_5fnamespace_7bprofilertests_2ecpp_7d_17',['anonymous_namespace{ProfilerTests.cpp}',['../namespaceanonymous__namespace_02_profiler_tests_8cpp_03.html',1,'']]],
-  ['anonymous_5fnamespace_7breadabilityanalyzertests_2ecpp_7d_18',['anonymous_namespace{ReadabilityAnalyzerTests.cpp}',['../namespaceanonymous__namespace_02_readability_analyzer_tests_8cpp_03.html',1,'']]],
-  ['anonymous_5fnamespace_7bsentimentanalizertest_2ecpp_7d_19',['anonymous_namespace{SentimentAnalizerTest.cpp}',['../namespaceanonymous__namespace_02_sentiment_analizer_test_8cpp_03.html',1,'']]],
-  ['anonymous_5fnamespace_7btextanalysissystemtests_2ecpp_7d_20',['anonymous_namespace{TextAnalysisSystemTests.cpp}',['../namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html',1,'']]],
-  ['anonymous_5fnamespace_7bthreadpooltests_2ecpp_7d_21',['anonymous_namespace{ThreadPoolTests.cpp}',['../namespaceanonymous__namespace_02_thread_pool_tests_8cpp_03.html',1,'']]],
-  ['anonymous_5fnamespace_7bwordfrequencyanalyzertest_2ecpp_7d_22',['anonymous_namespace{WordFrequencyAnalyzerTest.cpp}',['../namespaceanonymous__namespace_02_word_frequency_analyzer_test_8cpp_03.html',1,'']]],
-  ['application_20and_20tests_23',['Running the application and tests',['../index.html#autotoc_md22',1,'']]],
-  ['architecture_24',['Architecture',['../index.html#autotoc_md21',1,'']]],
-  ['averagesentencelength_25',['averageSentenceLength',['../struct_readability_analyzer_1_1_readability_metrics.html#acb78a5efa0e4aff2ca0ac6dae420fea6',1,'ReadabilityAnalyzer::ReadabilityMetrics']]],
-  ['averagewordlength_26',['averageWordLength',['../struct_readability_analyzer_1_1_readability_metrics.html#a0eb0d044f5dda1ef6539dadae2a29910',1,'ReadabilityAnalyzer::ReadabilityMetrics']]]
+  ['9_20profiling_20workload_20flow_0',['9. Profiling workload flow',['../md_doc_2_text_analysis_system__flow.html#autotoc_md11',1,'']]]
 ];

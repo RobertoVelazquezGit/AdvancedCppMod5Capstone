@@ -1,12 +1,16 @@
 var searchData=
 [
-  ['readability_20analysis_0',['Readability analysis',['../textanalyzer_cpu_release_x64.html#autotoc_md17',1,'']]],
-  ['regenerating_20this_20documentation_1',['Regenerating this documentation',['../index.html#autotoc_md24',1,'']]],
-  ['release_20x64_2',['TextAnalyzer CPU Profile — Release x64',['../textanalyzer_cpu_release_x64.html',1,'']]],
-  ['report_3',['CPU profiling report',['../index.html#autotoc_md23',1,'']]],
-  ['report_20formatting_4',['8. Report formatting',['../md_doc_2_text_analysis_system__flow.html#autotoc_md10',1,'']]],
-  ['resolved_20library_20functions_5',['Resolved library functions',['../textanalyzer_cpu_release_x64.html#autotoc_md16',1,'']]],
-  ['results_6',['Results',['../textanalyzer_cpu_release_x64.html#autotoc_md14',1,'']]],
-  ['results_7',['Second loop: collect results',['../md_doc_2_text_analysis_system__flow.html#autotoc_md5',1,'']]],
-  ['running_20the_20application_20and_20tests_8',['Running the application and tests',['../index.html#autotoc_md22',1,'']]]
+  ['para_20profiling_20de_20textanalysissystem_0',['Carga para profiling de TextAnalysisSystem',['../dir_59425e443f801f1f2fd8bbe4959a3ccf.html#autotoc_md31',1,'']]],
+  ['parallelism_20means_20here_1',['5. What parallelism means here',['../md_doc_2_text_analysis_system__flow.html#autotoc_md7',1,'']]],
+  ['percentages_2',['How to interpret the percentages',['../textanalyzer_cpu_release_x64.html#autotoc_md14',1,'']]],
+  ['processing_20flow_3',['2. Batch processing flow',['../md_doc_2_text_analysis_system__flow.html#autotoc_md2',1,'']]],
+  ['profile_20—_20release_20x64_4',['TextAnalyzer CPU Profile — Release x64',['../textanalyzer_cpu_release_x64.html',1,'']]],
+  ['profiling_20de_20textanalysissystem_5',['Carga para profiling de TextAnalysisSystem',['../dir_59425e443f801f1f2fd8bbe4959a3ccf.html#autotoc_md31',1,'']]],
+  ['profiling_20report_6',['CPU profiling report',['../index.html#autotoc_md24',1,'']]],
+  ['profiling_20workload_20flow_7',['9. Profiling workload flow',['../md_doc_2_text_analysis_system__flow.html#autotoc_md11',1,'']]],
+  ['proposed_20experiments_8',['Conclusions and proposed experiments',['../textanalyzer_cpu_release_x64.html#autotoc_md19',1,'']]],
+  ['prueba_20a_20filehandling_9',['AÃ±adir una prueba a FileHandling',['../dir_59425e443f801f1f2fd8bbe4959a3ccf.html#autotoc_md28',1,'']]],
+  ['prueba_20de_20integración_10',['TextAnalysisSystem: prueba de integración',['../dir_59425e443f801f1f2fd8bbe4959a3ccf.html#autotoc_md30',1,'']]],
+  ['pruebas_20de_20otra_20clase_11',['AÃ±adir pruebas de otra clase',['../dir_59425e443f801f1f2fd8bbe4959a3ccf.html#autotoc_md29',1,'']]],
+  ['pruebas_20de_20textanalyzer_20sin_20frameworks_12',['Pruebas de TextAnalyzer sin frameworks',['../dir_59425e443f801f1f2fd8bbe4959a3ccf.html#autotoc_md26',1,'']]]
 ];

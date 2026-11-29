@@ -171,14 +171,6 @@ Functions</h2></td></tr>
 <dl class="section note"><dt>Note</dt><dd>Compiled only when FACTORYANALYZER_RUN_TESTS is enabled. </dd></dl>
 <p>&lt; Number of successful test cases.</p>
 <p>&lt; Number of test cases that threw an exception.</p>
-<p>Executes one case, records its outcome, and lets later cases continue. </p><dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">name</td><td>Human-readable label printed with the outcome. </td></tr>
-    <tr><td class="paramname">action</td><td>Callable containing the test expectations.</td></tr>
-  </table>
-  </dd>
-</dl>
-<p>Reports standard and unknown exceptions as test failures.</p>
 <p>Checks frequency selection and normalized word counts.</p>
 <p>Checks readability selection and basic text metrics.</p>
 <p>Checks sentiment selection and a known positive score.</p>
@@ -223,7 +215,7 @@ Here is the call graph for this function:</div>
 <p>Pointer to a function returning void and taking const fs::path&amp;.</p>
 <p>Invoked as test.run(directory). The argument identifies the isolated fixture directory. Returning normally indicates success; throwing an exception reports failure to the surrounding runner.</p>
 
-<p class="definition">Definition at line <a class="el" href="_file_handling_tests_8cpp_source.html#l00330">330</a> of file <a class="el" href="_file_handling_tests_8cpp_source.html">FileHandlingTests.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_file_handling_tests_8cpp_source.html#l00331">331</a> of file <a class="el" href="_file_handling_tests_8cpp_source.html">FileHandlingTests.cpp</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -283,7 +275,7 @@ Here is the call graph for this function:</div>
 <p>Uses public analyze() results to exercise the private counting helpers. Cases reflect the documented heuristics, including punctuation-only tokens and abbreviation limitations. Each failure is reported without stopping later cases. </p>
 <p>Named input and independently specified expected counts.</p>
 
-<p class="definition">Definition at line <a class="el" href="_readability_analyzer_tests_8cpp_source.html#l00045">45</a> of file <a class="el" href="_readability_analyzer_tests_8cpp_source.html">ReadabilityAnalyzerTests.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_readability_analyzer_tests_8cpp_source.html#l00046">46</a> of file <a class="el" href="_readability_analyzer_tests_8cpp_source.html">ReadabilityAnalyzerTests.cpp</a>.</p>
 
 </div>
 </div>
@@ -384,14 +376,6 @@ Here is the call graph for this function:</div>
 <dl class="section note"><dt>Note</dt><dd>Compiled only when TREADPOOL_RUN_TESTS is enabled. </dd></dl>
 <p>&lt; Number of cases completed successfully.</p>
 <p>&lt; Number of cases that raised an exception.</p>
-<p>Executes a case and records its result without aborting the suite. </p><dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">name</td><td>Human-readable label printed with the outcome. </td></tr>
-    <tr><td class="paramname">action</td><td>Callable containing the test and its expectations.</td></tr>
-  </table>
-  </dd>
-</dl>
-<p>Standard and unknown exceptions are reported as failures.</p>
 <p>Verifies that a pool with no workers throws invalid_argument.</p>
 <p>Checks that idle workers wake and join when the pool is destroyed.</p>
 <p>Checks mixed parameters, a parameterless task, and future consumption.</p>
@@ -458,7 +442,7 @@ Here is the call graph for this function:</div>
 <p>Checks exact result types and counts, input preservation, independent calls, and the display name. A failed case does not prevent later cases from running. ASCII fixtures follow the current byte-based cleanup contract. </p>
 <p>Associates a named input with its complete expected result.</p>
 
-<p class="definition">Definition at line <a class="el" href="_word_frequency_analyzer_test_8cpp_source.html#l00039">39</a> of file <a class="el" href="_word_frequency_analyzer_test_8cpp_source.html">WordFrequencyAnalyzerTest.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_word_frequency_analyzer_test_8cpp_source.html#l00040">40</a> of file <a class="el" href="_word_frequency_analyzer_test_8cpp_source.html">WordFrequencyAnalyzerTest.cpp</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">

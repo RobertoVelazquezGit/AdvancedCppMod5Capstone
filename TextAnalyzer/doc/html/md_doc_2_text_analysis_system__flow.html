@@ -122,13 +122,13 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('md_doc_2_text_
 <p>The diagrams use Mermaid and can be displayed in a Markdown viewer with Mermaid support. This document describes the project's current implementation.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
 1. What <span class="tt">main</span> currently executes</h1>
-<p>If test suites are enabled through <span class="tt"><a class="el" href="_run_config_8h_source.html">RunConfig.h</a></span>, <span class="tt">main</span> runs all selected suites and exits with status 0 if they pass, or 1 otherwise. Normal application startup is skipped in that case.</p>
+<p>If test suites are enabled through <span class="tt"><a class="el" href="_run_config_8h_source.html">RunConfig.h</a></span>, <span class="tt">main</span> runs all selected suites and exits with status 0 if they pass, or 1 otherwise. Normal application startup is skipped in that case. This also applies to the profiling workload selected by <span class="tt">PROFILER_RUN_TESTS</span>: <span class="tt">main</span> calls <span class="tt"><a class="el" href="namespace_tests.html#a87a83b7a536446c5fa451a8967d15a97" title="Reuses one system for a warm-up and repeated analysis/report calls.">Tests::runProfilerTests()</a></span> after any other selected suites. Changing these compile-time switches requires rebuilding.</p>
 <p>Otherwise, <span class="tt">main</span> expects <span class="tt">&lt;filename&gt; [num_threads]</span>. It constructs <span class="tt"><a class="el" href="class_text_analysis_system.html" title="Owns a thread pool and the frequency, readability, and sentiment analyzers.">TextAnalysisSystem</a></span>, calls <span class="tt">analyzeFile(filename)</span> (which delegates to <span class="tt">analyzeText</span>), and prints <span class="tt">generateReport(results)</span> to standard output. It does not call <span class="tt">batchProcess</span> or save a report file in this path.</p>
 <div class="mermaidgraph">
 <pre class="mermaid">
 flowchart TD
-    A[main] --&gt; B{Are tests enabled?}
-    B --&gt;|Yes| C[Run suites and return their status]
+    A[main] --&gt; B{Any test or profiling suite enabled?}
+    B --&gt;|Yes| C[Run selected suites including profiling and return combined status]
     B --&gt;|No| D{Filename supplied?}
     D --&gt;|No| E[Print usage and return 1]
     D --&gt;|Yes| F[Read filename and optional numThreads]
@@ -277,7 +277,30 @@ sequenceDiagram
 <li>An empty results map prints <span class="tt">No analysis results available.</span>. Missing analyzers are omitted; unknown names receive an unsupported-format message.</li>
 <li>A recognized analyzer name with the wrong <span class="tt">std::any</span> payload type causes <span class="tt">std::bad_any_cast</span>.</li>
 </ul>
-<p>Batch processing scans one directory level with an exact, case-sensitive extension filter. It snapshots the input list before preparing the output directory. Each output name uses the input stem plus <span class="tt">_report.txt</span>; existing reports are overwritten. Non-standard exceptions propagate rather than being logged and skipped. </p>
+<p>Batch processing scans one directory level with an exact, case-sensitive extension filter. It snapshots the input list before preparing the output directory. Each output name uses the input stem plus <span class="tt">_report.txt</span>; existing reports are overwritten. Non-standard exceptions propagate rather than being logged and skipped.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
+9. Profiling workload flow</h1>
+<p><span class="tt"><a class="el" href="_profiler_tests_8cpp.html" title="Repeatable CPU/allocation workload using the real three analyzers.">tests/ProfilerTests.cpp</a></span> exercises the same <span class="tt">analyzeText</span> and <span class="tt">generateReport</span> methods described above. It does not use <span class="tt">analyzeFile</span> or <span class="tt">batchProcess</span>. At this review, <span class="tt">PROFILER_RUN_TESTS</span> is set to <span class="tt">0</span> in <span class="tt"><a class="el" href="_run_config_8h_source.html">RunConfig.h</a></span>. To run only the profiling workload, set it to <span class="tt">1</span>, leave the other suites at <span class="tt">0</span>, and rebuild. No command-line arguments or input files are required for this path.</p>
+<p>The configured workload parameters are 100000 generated lines (1500000 words), 20 measured iterations, and 3 worker threads. These are controlled by <span class="tt">PROFILER_TEXT_LINES</span>, <span class="tt">PROFILER_ITERATIONS</span>, and <span class="tt">PROFILER_THREADS</span>.</p>
+<div class="mermaidgraph">
+<pre class="mermaid">
+flowchart TD
+    A[main calls runProfilerTests] --&gt; B[Generate text once in memory]
+    B --&gt; C[Construct one TextAnalysisSystem]
+    C --&gt; D[Warm-up: analyze text, validate results, generate report]
+    D --&gt; E[Start steady-clock timer]
+    E --&gt; F{More measured iterations?}
+    F --&gt;|Yes| G[analyzeText using the same system and text]
+    G --&gt; H[Validate results and generate report]
+    H --&gt; I[Accumulate report bytes and release iteration results]
+    I --&gt; F
+    F --&gt;|No| J[Stop timer and print elapsed time and report bytes]
+    J --&gt; K[Destroy system and return success to main]</pre>
+</div>
+<p>The workload catches standard and non-standard exceptions, logs a failure, and returns <span class="tt">1</span>; successful completion returns <span class="tt">0</span>. <span class="tt">main</span> combines that status with those of any other enabled suites.</p>
+<p>Each analysis waits for its accepted tasks before the next iteration begins. Parallelism remains between the three analyzers, not between iterations. Reports are generated in memory and are not printed in full or written to files. The <span class="tt">std::uint64_t</span> byte counter accumulates report sizes, not the reports themselves.</p>
+<p>The printed duration includes analysis, validation, report formatting, and release of per-iteration results. It excludes input generation, system construction, warm-up, and system destruction. A profiler capturing the full process also records those excluded phases; console messages do not automatically restrict the profiler capture interval.</p>
+<p>Use Release x64 for performance measurements. See the <a class="el" href="textanalyzer_cpu_release_x64.html#md_doc_2_text_analyzer___c_p_u___release__x64" title="doc/TextAnalyzer_CPU_Release_x64.md">CPU profiling report</a> for the recorded baseline, percentage interpretation, conclusions, and limitations. Its Doxygen page can also be referenced as <a class="el" href="textanalyzer_cpu_release_x64.html" title="TextAnalyzer CPU Profile — Release x64">TextAnalyzer CPU Profile — Release x64</a>. </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
 </div><!-- doc-content -->
