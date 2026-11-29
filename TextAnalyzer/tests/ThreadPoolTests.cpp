@@ -46,11 +46,11 @@ int Tests::runThreadPoolTests() {
     int passed = 0; ///< Number of cases completed successfully.
     int failed = 0; ///< Number of cases that raised an exception.
     std::cout << "ThreadPool tests\n";
-    /**
-     * @brief Executes a case and records its result without aborting the suite.
-     * @param name Human-readable label printed with the outcome.
-     * @param action Callable containing the test and its expectations.
-     * @details Standard and unknown exceptions are reported as failures.
+    /*
+     * Executes a case and records its result without aborting the suite.
+     * name: Human-readable label printed with the outcome.
+     * action: Callable containing the test and its expectations.
+     * Standard and unknown exceptions are reported as failures.
      */
     const auto run = [&](const char* name, auto action) {
         try {

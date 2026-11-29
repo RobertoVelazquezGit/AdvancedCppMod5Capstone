@@ -1,0 +1,6 @@
+<map id="anonymous_namespace{ThreadPoolTests::cpp}::calculate" name="anonymous_namespace{ThreadPoolTests::cpp}::calculate">
+<area shape="rect" id="Node000001" title="Provides a plain function for testing mixed argument types." alt="" coords="231,29,393,88"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="345,14,333,10,312,8,293,10,281,15,275,21,274,31,269,27,270,19,278,10,292,5,312,3,335,5,350,15"/>
+<area shape="rect" id="Node000002" href="$namespace_tests.html#a9d0c628985c855cf344e0eb03f59f56d" title="Checks task results, ownership, concurrency, and orderly shutdown." alt="" coords="5,45,183,72"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="213,59,183,61,183,56,218,58"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="anonymous_namespace{FactoryAnalyzerTests.cpp}::TrackingAnalyzer" name="anonymous_namespace{FactoryAnalyzerTests.cpp}::TrackingAnalyzer">
+<area shape="rect" id="Node000001" title="Tracks destruction and echoes input to verify engine delegation." alt="" coords="5,80,187,139"/>
+<area shape="rect" id="Node000002" href="$class_text_analyzer.html" title="Abstract base class for text analysis algorithms." alt="" coords="47,5,145,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,46,99,80,93,79,94,50"/>
+</map>

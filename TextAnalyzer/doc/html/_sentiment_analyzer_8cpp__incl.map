@@ -1,0 +1,21 @@
+<map id="SentimentAnalyzer.cpp" name="SentimentAnalyzer.cpp">
+<area shape="rect" id="Node000001" title="Implements dictionary initialization and normalized sentiment scoring." alt="" coords="222,5,378,32"/>
+<area shape="rect" id="Node000002" href="$_sentiment_analyzer_8h.html" title="Declares the dictionary&#45;based sentiment analyzer." alt="" coords="52,80,194,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="268,34,169,76,167,71,271,31"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="218,80,292,107"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="294,31,273,68,269,65,291,34"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="317,80,377,107"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="309,30,333,67,328,67,308,35"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="401,80,469,107"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="324,30,401,72,395,73,323,35"/>
+<area shape="rect" id="Node000003" href="$_text_analyzer_8h.html" title="Declares the abstract interface shared by text analyzers." alt="" coords="23,155,132,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="117,105,96,143,91,140,114,109"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="15,229,57,256"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="75,109,41,128,26,140,13,156,9,170,9,185,21,215,16,216,4,186,3,169,9,153,22,137,38,123,78,105"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="91,229,144,256"/>
+<area shape="poly" id="edge6_Node000002_Node000005" title=" " alt="" coords="130,104,145,140,148,161,147,182,134,217,130,214,142,181,143,161,140,141,129,109"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="207,155,311,181"/>
+<area shape="poly" id="edge7_Node000002_Node000006" title=" " alt="" coords="147,105,224,146,219,148,146,110"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="73,180,53,217,49,215,68,183"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="86,180,106,216,101,216,83,184"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="TextAnalysisSystem::TextAnalysisSystem" name="TextAnalysisSystem::TextAnalysisSystem">
+<area shape="rect" id="Node000001" title="Starts the thread pool and creates the three default analyzers." alt="" coords="5,5,155,48"/>
+<area shape="rect" id="Node000002" href="$class_analyzer_factory.html#ab1d8e42a5dd4d069a6673122f8b0c66b" title="Creates an analyzer of the specified type." alt="" coords="203,13,414,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="155,24,190,26,184,27,155,29"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$class_text_analyzer.html" title="Abstract base class for text analysis algorithms." alt="" coords="5,81,103,108"/>
+<area shape="rect" id="Node000001" href="$class_readability_analyzer.html" title="Estimates English readability using Flesch formulas." alt="" coords="173,5,310,32"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="90,71,150,42,186,31,182,34,152,46,93,75"/>
+<area shape="rect" id="Node000002" href="$class_sentiment_analyzer.html" title="Scores text using built&#45;in positive and negative English word lists." alt="" coords="176,56,307,83"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="117,84,177,77,173,80,119,89"/>
+<area shape="rect" id="Node000003" href="$class_word_frequency_analyzer.html" title="Counts occurrences of words after punctuation removal and lowercasing." alt="" coords="160,107,323,133"/>
+<area shape="poly" id="edge3_Node000000_Node000003" title=" " alt="" coords="118,101,162,108,157,110,118,106"/>
+<area shape="rect" id="Node000004" href="$classanonymous__namespace_02_factory_analyzer_tests_8cpp_03_1_1_tracking_analyzer.html" title="Tracks destruction and echoes input to verify engine delegation." alt="" coords="151,157,332,216"/>
+<area shape="poly" id="edge4_Node000000_Node000004" title=" " alt="" coords="94,113,152,143,177,157,172,157,149,148,93,118"/>
+</map>

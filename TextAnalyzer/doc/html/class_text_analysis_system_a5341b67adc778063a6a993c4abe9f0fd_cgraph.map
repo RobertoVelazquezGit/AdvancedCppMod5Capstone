@@ -1,0 +1,10 @@
+<map id="TextAnalysisSystem::analyzeFile" name="TextAnalysisSystem::analyzeFile">
+<area shape="rect" id="Node000001" title="Reads a text file and delegates to analyzeText()." alt="" coords="5,47,147,89"/>
+<area shape="rect" id="Node000002" href="$class_text_analysis_system.html#a70070626d999ac43b1113c605177dae6" title="Submits all analyzers to the thread pool and collects their results." alt="" coords="210,5,352,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="146,51,198,43,193,45,148,56"/>
+<area shape="rect" id="Node000004" href="$namespace_file_handling.html#a6ab410c1b7566322f31e88c6ee8f8618" title="Reads the file using an input stream and an in&#45;memory buffer." alt="" coords="195,96,367,123"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="147,80,199,92,194,93,147,85"/>
+<area shape="rect" id="Node000003" href="$class_thread_pool.html#adc1becb7bf685fdaffcd769d4259a3f7" title="Enqueues a callable and returns a future for its result." alt="" coords="415,13,559,40"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="351,24,402,26,397,27,352,29"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="246,95,240,87,244,78,258,71,281,69,305,72,320,81,314,80,304,77,281,75,259,77,248,81,245,87,251,97"/>
+</map>

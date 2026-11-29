@@ -1,0 +1,5 @@
+<map id="SentimentAnalyzer::getName" name="SentimentAnalyzer::getName">
+<area shape="rect" id="Node000001" title="Gets the display name of this analyzer." alt="" coords="243,5,382,48"/>
+<area shape="rect" id="Node000002" href="$namespace_tests.html#a66e37d4dcbff0af303f298e9bb615288" title="Runs sentiment checks and reports each result." alt="" coords="5,5,195,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,27,195,29,195,24,230,26"/>
+</map>

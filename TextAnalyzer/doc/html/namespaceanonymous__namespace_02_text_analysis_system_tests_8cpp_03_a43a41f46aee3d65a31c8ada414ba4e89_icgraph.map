@@ -1,0 +1,17 @@
+<map id="anonymous_namespace{TextAnalysisSystemTests::cpp}::verify" name="anonymous_namespace{TextAnalysisSystemTests::cpp}::verify">
+<area shape="rect" id="Node000001" title="Checks all three payload types and independently calculated values." alt="" coords="478,136,655,195"/>
+<area shape="poly" id="edge10_Node000001_Node000001" title=" " alt="" coords="601,121,589,117,567,115,547,117,534,121,528,128,527,137,523,134,523,126,531,117,546,111,567,109,590,112,606,121"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#ae1a4e77ef5ecc0d9a99fa38cf53dcb40" title="Reads real files, including a valid empty file." alt="" coords="253,29,430,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="488,129,429,102,406,91,406,86,431,98,493,129"/>
+<area shape="rect" id="Node000004" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#a7c05cdea499ae53edd04af105499c326" title="Checks a missing file returns no results and the system remains usable." alt="" coords="253,136,430,195"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="460,166,431,168,430,163,465,165"/>
+<area shape="rect" id="Node000005" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#a39ffa4b359c07d6400502ac07cd5b725" title="Exercises queued tasks with one worker and parallel workers, repeatedly." alt="" coords="253,243,430,301"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="492,201,406,245,404,240,487,202"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="376,15,363,10,341,8,322,10,309,15,303,21,302,30,297,28,298,19,306,10,321,5,341,3,365,5,381,14"/>
+<area shape="rect" id="Node000003" href="$namespace_tests.html#a194ca95967a85512ae0334bccf31fcf7" title="Runs isolated text, file, and batch integration tests." alt="" coords="5,144,205,187"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="259,97,156,146,153,141,262,93"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="235,166,206,168,204,163,240,164"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="375,121,363,117,341,115,322,117,309,121,303,128,302,137,297,134,298,126,306,117,321,111,341,109,365,112,381,121"/>
+<area shape="poly" id="edge8_Node000005_Node000003" title=" " alt="" coords="258,237,154,190,155,185,263,235"/>
+<area shape="poly" id="edge9_Node000005_Node000005" title=" " alt="" coords="375,228,363,224,341,221,322,223,309,228,303,234,302,244,298,241,298,232,306,224,321,218,341,216,365,219,381,228"/>
+</map>

@@ -16,6 +16,7 @@
 #include <string>
 
 namespace {
+    /** @brief Alias for the readability result type used by these tests. */
     using Metrics = ReadabilityAnalyzer::ReadabilityMetrics;
 
     /// @brief Checks an expectation in Debug and Release builds.

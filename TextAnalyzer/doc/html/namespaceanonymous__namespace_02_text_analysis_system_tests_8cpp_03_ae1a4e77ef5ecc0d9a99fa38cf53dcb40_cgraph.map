@@ -1,0 +1,24 @@
+<map id="anonymous_namespace{TextAnalysisSystemTests::cpp}::testFiles" name="anonymous_namespace{TextAnalysisSystemTests::cpp}::testFiles">
+<area shape="rect" id="Node000001" title="Reads real files, including a valid empty file." alt="" coords="5,175,183,233"/>
+<area shape="poly" id="edge6_Node000001_Node000001" title=" " alt="" coords="50,174,51,164,59,156,73,150,94,148,117,151,133,159,128,161,116,156,94,153,74,155,62,160,55,166,55,175"/>
+<area shape="rect" id="Node000002" href="$class_text_analysis_system.html#a5341b67adc778063a6a993c4abe9f0fd" title="Reads a text file and delegates to analyzeText()." alt="" coords="249,84,390,127"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,172,230,136,247,131,242,134,232,141,156,176"/>
+<area shape="rect" id="Node000006" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#a43a41f46aee3d65a31c8ada414ba4e89" title="Checks all three payload types and independently calculated values." alt="" coords="231,175,408,233"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="182,201,217,203,213,205,183,207"/>
+<area shape="rect" id="Node000008" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#adc201295df5cc0813347aec3e0a14468" title="Writes independent input fixtures, checking stream errors." alt="" coords="231,281,408,340"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="158,231,244,273,239,275,157,237"/>
+<area shape="rect" id="Node000003" href="$class_text_analysis_system.html#a70070626d999ac43b1113c605177dae6" title="Submits all analyzers to the thread pool and collects their results." alt="" coords="490,5,631,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="385,81,455,57,479,52,474,54,457,63,387,86"/>
+<area shape="rect" id="Node000005" href="$namespace_file_handling.html#a6ab410c1b7566322f31e88c6ee8f8618" title="Reads the file using an input stream and an in&#45;memory buffer." alt="" coords="474,96,647,123"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="390,104,461,107,456,108,391,109"/>
+<area shape="rect" id="Node000004" href="$class_thread_pool.html#adc1becb7bf685fdaffcd769d4259a3f7" title="Enqueues a callable and returns a future for its result." alt="" coords="713,13,858,40"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="631,24,700,26,695,27,632,29"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="522,95,516,87,521,77,536,71,561,69,587,72,603,81,598,81,586,77,561,75,537,77,524,81,521,87,528,96"/>
+<area shape="poly" id="edge10_Node000006_Node000006" title=" " alt="" coords="275,173,276,164,284,156,299,150,319,148,343,151,359,160,353,160,341,156,319,153,300,155,287,160,281,166,280,176"/>
+<area shape="rect" id="Node000007" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#a71e3c78f491c6a4fa97dd16905c91b6f" title="Reports a failed expectation in both Debug and Release builds." alt="" coords="472,175,649,233"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="408,201,459,204,454,204,409,207"/>
+<area shape="poly" id="edge9_Node000007_Node000007" title=" " alt="" coords="517,173,517,164,525,156,540,150,561,148,584,151,600,160,595,160,583,156,561,153,541,155,528,160,522,166,521,176"/>
+<area shape="poly" id="edge13_Node000008_Node000008" title=" " alt="" coords="276,279,276,271,284,262,299,257,319,255,343,257,359,267,353,266,341,262,319,260,300,262,287,267,281,273,280,283"/>
+<area shape="rect" id="Node000009" href="$classanonymous__namespace_02_text_analysis_system_tests_8cpp_03_1_1_temporary_directory.html#a542948b17e9548b6a30218572199faf1" title="Provides the owned temporary directory path." alt="" coords="456,281,665,340"/>
+<area shape="poly" id="edge12_Node000008_Node000009" title=" " alt="" coords="408,308,443,311,438,311,409,313"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="anonymous_namespace{TextAnalysisSystemTests::cpp}::read" name="anonymous_namespace{TextAnalysisSystemTests::cpp}::read">
+<area shape="rect" id="Node000001" title="Reads generated reports independently of FileHandling." alt="" coords="5,71,183,129"/>
+<area shape="poly" id="edge4_Node000001_Node000001" title=" " alt="" coords="47,70,48,60,56,51,72,46,94,44,120,47,137,56,131,57,118,52,94,49,73,51,59,56,52,62,52,71"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#a71e3c78f491c6a4fa97dd16905c91b6f" title="Reports a failed expectation in both Debug and Release builds." alt="" coords="247,29,424,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,82,234,75,229,77,184,87"/>
+<area shape="rect" id="Node000003" href="$classanonymous__namespace_02_text_analysis_system_tests_8cpp_03_1_1_temporary_directory.html#a542948b17e9548b6a30218572199faf1" title="Provides the owned temporary directory path." alt="" coords="231,112,440,171"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="183,113,218,120,213,121,183,118"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="288,28,289,19,298,10,313,5,335,3,361,5,378,15,373,15,360,11,335,8,314,10,300,15,294,21,293,30"/>
+</map>

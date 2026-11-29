@@ -1,0 +1,15 @@
+<map id="anonymous_namespace{FileHandlingTests::cpp}::testListFilesByExtension" name="anonymous_namespace{FileHandlingTests::cpp}::testListFilesByExtension">
+<area shape="rect" id="Node000001" title="Checks exact, case&#45;sensitive extension filtering without recursion." alt="" coords="5,136,205,195"/>
+<area shape="poly" id="edge8_Node000001_Node000001" title=" " alt="" coords="60,135,61,126,69,117,84,111,105,109,129,112,145,120,140,122,127,117,105,115,85,117,72,121,66,128,65,136"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#af6228c3a6ff3e320a93c08a8005fb895" title="Reports a failed expectation in both Debug and Release builds." alt="" coords="253,29,415,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="169,133,257,93,253,97,171,138"/>
+<area shape="rect" id="Node000003" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#a71fdb3b1d481474b3d0bd8a47ad41be0" title="Creates a file with known contents to prepare a test fixture." alt="" coords="253,136,415,195"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="204,163,239,165,234,166,205,168"/>
+<area shape="rect" id="Node000005" href="$namespace_file_handling.html#ad0897d536d9dedcfcac730c682b76f80" title="Scans one directory level and filters entries by type and extension." alt="" coords="261,243,407,269"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="182,193,286,236,281,237,180,198"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="289,28,290,19,298,10,313,5,334,3,358,5,374,14,369,15,356,10,334,8,314,10,301,15,295,21,294,30"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="289,134,290,126,298,117,313,111,334,109,358,112,374,121,369,121,356,117,334,115,314,117,301,121,295,128,294,137"/>
+<area shape="rect" id="Node000004" href="$classanonymous__namespace_02_file_handling_tests_8cpp_03_1_1_temporary_directory.html#a62108b8d29a69b214d91c642482f7737" title="Provides the owned temporary directory path." alt="" coords="463,136,664,195"/>
+<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="415,163,450,165,445,166,416,168"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="295,241,288,234,293,224,309,218,334,216,362,219,377,228,372,227,360,224,334,221,310,223,297,228,294,233,300,243"/>
+</map>

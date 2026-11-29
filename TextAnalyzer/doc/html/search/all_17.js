@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['read_0',['read',['../namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#ad505362448af33c7d39536175c40a396',1,'anonymous_namespace{TextAnalysisSystemTests.cpp}']]],
+  ['readability_20analysis_1',['Readability analysis',['../textanalyzer_cpu_release_x64.html#autotoc_md17',1,'']]],
+  ['readabilityanalyzer_2',['ReadabilityAnalyzer',['../class_readability_analyzer.html',1,'']]],
+  ['readabilityanalyzer_2ecpp_3',['ReadabilityAnalyzer.cpp',['../_readability_analyzer_8cpp.html',1,'']]],
+  ['readabilityanalyzer_2eh_4',['ReadabilityAnalyzer.h',['../_readability_analyzer_8h.html',1,'']]],
+  ['readabilityanalyzertests_2ecpp_5',['ReadabilityAnalyzerTests.cpp',['../_readability_analyzer_tests_8cpp.html',1,'']]],
+  ['readabilityanalyzertests_2eh_6',['ReadabilityAnalyzerTests.h',['../_readability_analyzer_tests_8h.html',1,'']]],
+  ['readabilitymetrics_7',['ReadabilityMetrics',['../struct_readability_analyzer_1_1_readability_metrics.html',1,'ReadabilityAnalyzer']]],
+  ['readtextfile_8',['readTextFile',['../namespace_file_handling.html#a6ab410c1b7566322f31e88c6ee8f8618',1,'FileHandling']]],
+  ['regenerating_20this_20documentation_9',['Regenerating this documentation',['../index.html#autotoc_md24',1,'']]],
+  ['release_20x64_10',['TextAnalyzer CPU Profile — Release x64',['../textanalyzer_cpu_release_x64.html',1,'']]],
+  ['report_11',['CPU profiling report',['../index.html#autotoc_md23',1,'']]],
+  ['report_20formatting_12',['8. Report formatting',['../md_doc_2_text_analysis_system__flow.html#autotoc_md10',1,'']]],
+  ['resolved_20library_20functions_13',['Resolved library functions',['../textanalyzer_cpu_release_x64.html#autotoc_md16',1,'']]],
+  ['results_14',['Results',['../textanalyzer_cpu_release_x64.html#autotoc_md14',1,'']]],
+  ['results_15',['Second loop: collect results',['../md_doc_2_text_analysis_system__flow.html#autotoc_md5',1,'']]],
+  ['runfactoryanalyzertests_16',['runFactoryAnalyzerTests',['../namespace_tests.html#a3f58a0b40bf978a3f76591ea55c8b94a',1,'Tests']]],
+  ['runfilehandlingtests_17',['runFileHandlingTests',['../namespace_tests.html#a06dd780a6ea6699c6b76bab20d3ecc71',1,'Tests']]],
+  ['running_20the_20application_20and_20tests_18',['Running the application and tests',['../index.html#autotoc_md22',1,'']]],
+  ['runprofilertests_19',['runProfilerTests',['../namespace_tests.html#a87a83b7a536446c5fa451a8967d15a97',1,'Tests']]],
+  ['runreadabilityanalyzertests_20',['runReadabilityAnalyzerTests',['../namespace_tests.html#a9384702943019846f8d8bb988d696d3c',1,'Tests']]],
+  ['runsentimentanalyzertests_21',['runSentimentAnalyzerTests',['../namespace_tests.html#a66e37d4dcbff0af303f298e9bb615288',1,'Tests']]],
+  ['runtextanalysissystemtests_22',['runTextAnalysisSystemTests',['../namespace_tests.html#a194ca95967a85512ae0334bccf31fcf7',1,'Tests']]],
+  ['runthreadpooltests_23',['runThreadPoolTests',['../namespace_tests.html#a9d0c628985c855cf344e0eb03f59f56d',1,'Tests']]],
+  ['runwordfrequencyanalyzertests_24',['runWordFrequencyAnalyzerTests',['../namespace_tests.html#a06b2f111dcd70b06b952e48c67fa6fc6',1,'Tests']]]
+];

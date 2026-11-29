@@ -1,0 +1,50 @@
+<map id="TextAnalyzer.h" name="TextAnalyzer.h">
+<area shape="rect" id="Node000001" title="Declares the abstract interface shared by text analyzers." alt="" coords="775,5,884,32"/>
+<area shape="rect" id="Node000002" href="$_factory_analyzer_8h.html" title="Declares the analyzer factory and analysis context." alt="" coords="766,80,893,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="831,46,832,81,827,78,828,50"/>
+<area shape="rect" id="Node000004" href="$_text_analysis_system_8h.html" title="Declares the text analysis system and its owned resources." alt="" coords="457,163,610,189"/>
+<area shape="poly" id="edge22_Node000001_Node000004" title=" " alt="" coords="757,29,649,51,600,65,569,82,554,100,545,122,536,164,532,160,540,121,550,98,565,78,598,60,648,46,762,27"/>
+<area shape="rect" id="Node000006" href="$main_8cpp_source.html" title=" " alt="" coords="54,253,128,280"/>
+<area shape="poly" id="edge29_Node000001_Node000006" title=" " alt="" coords="757,21,581,29,470,37,356,49,245,66,146,89,67,119,37,137,16,156,9,168,9,181,13,194,22,207,46,231,73,252,68,254,43,235,18,210,9,196,3,182,4,167,11,153,34,132,65,114,145,84,244,61,355,44,470,32,581,24,762,20"/>
+<area shape="rect" id="Node000010" href="$_readability_analyzer_8h.html" title="Declares an English readability analyzer and its result metrics." alt="" coords="579,80,728,107"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="787,37,685,82,684,77,782,39"/>
+<area shape="rect" id="Node000013" href="$_sentiment_analyzer_8h.html" title="Declares the dictionary&#45;based sentiment analyzer." alt="" coords="917,80,1059,107"/>
+<area shape="poly" id="edge17_Node000001_Node000013" title=" " alt="" coords="871,36,963,79,958,79,871,41"/>
+<area shape="rect" id="Node000016" href="$_text_analyzer_8cpp.html" title="Defines the virtual destructor of the abstract analyzer interface." alt="" coords="1282,80,1404,107"/>
+<area shape="poly" id="edge23_Node000001_Node000016" title=" " alt="" coords="899,26,1270,77,1284,82,1279,82,1269,83,899,32"/>
+<area shape="rect" id="Node000017" href="$_word_frequency_analyzer_8h.html" title="Declares the word frequency analyzer." alt="" coords="1084,80,1258,107"/>
+<area shape="poly" id="edge24_Node000001_Node000017" title=" " alt="" coords="899,32,1114,79,1108,80,899,37"/>
+<area shape="rect" id="Node000003" href="$_factory_analyzer_8cpp.html" title="Implements analyzer creation and analysis delegation." alt="" coords="964,163,1106,189"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="876,110,1005,162,1000,162,875,115"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="771,111,581,165,579,160,766,112"/>
+<area shape="rect" id="Node000009" href="$_factory_analyzer_tests_8cpp.html" title="Tests analyzer selection, ownership transfer, and engine delegation." alt="" coords="734,163,941,189"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="834,120,839,164,834,161,831,124"/>
+<area shape="rect" id="Node000005" href="$_text_analysis_system_8cpp.html" title="Implements parallel text analysis and English report formatting." alt="" coords="198,253,365,280"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="486,195,318,255,317,250,480,195"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="467,193,446,200,187,248,129,260,128,255,186,243,445,195,462,194"/>
+<area shape="rect" id="Node000007" href="$_profiler_tests_8cpp.html" title="Repeatable CPU/allocation workload using the real three analyzers." alt="" coords="445,253,598,280"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="532,203,525,255,521,251,528,207"/>
+<area shape="rect" id="Node000008" href="$_text_analysis_system_tests_8cpp.html" title="Integration tests using the public system API and isolated real files." alt="" coords="622,245,797,288"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="573,194,671,245,666,245,572,199"/>
+<area shape="poly" id="edge10_Node000010_Node000003" title=" " alt="" coords="735,107,953,152,987,162,982,162,952,157,735,113"/>
+<area shape="poly" id="edge12_Node000010_Node000005" title=" " alt="" coords="561,96,476,102,383,111,302,129,273,141,253,156,246,167,244,179,248,205,260,231,274,254,269,252,256,233,243,207,239,179,242,165,249,153,270,137,301,124,382,106,476,96,567,94"/>
+<area shape="poly" id="edge14_Node000010_Node000007" title=" " alt="" coords="652,120,643,161,624,199,607,217,589,232,550,255,549,250,585,228,604,213,619,196,638,159,648,124"/>
+<area shape="poly" id="edge16_Node000010_Node000008" title=" " alt="" coords="664,119,705,246,700,244,661,123"/>
+<area shape="poly" id="edge13_Node000010_Node000009" title=" " alt="" coords="697,111,812,162,806,162,696,116"/>
+<area shape="rect" id="Node000011" href="$_readability_analyzer_8cpp.html" title="Implements heuristic English text counts and Flesch readability metrics." alt="" coords="26,163,188,189"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="561,106,398,129,207,157,167,165,166,160,206,152,397,124,566,104"/>
+<area shape="rect" id="Node000012" href="$_readability_analyzer_tests_8cpp.html" title="Tests readability counts, scores, and the public analyzer contract." alt="" coords="263,155,433,197"/>
+<area shape="poly" id="edge15_Node000010_Node000012" title=" " alt="" coords="588,112,428,157,426,151,593,110"/>
+<area shape="poly" id="edge18_Node000013_Node000003" title=" " alt="" coords="1004,118,1030,164,1025,161,1002,122"/>
+<area shape="poly" id="edge20_Node000013_Node000009" title=" " alt="" coords="954,113,862,165,860,160,949,115"/>
+<area shape="rect" id="Node000014" href="$_sentiment_analyzer_8cpp.html" title="Implements dictionary initialization and normalized sentiment scoring." alt="" coords="1365,163,1521,189"/>
+<area shape="poly" id="edge19_Node000013_Node000014" title=" " alt="" coords="1075,105,1353,152,1391,162,1385,162,1352,157,1075,110"/>
+<area shape="rect" id="Node000015" href="$_sentiment_analizer_test_8cpp.html" title="Tests sentiment scores, normalization, and the public analyzer contract." alt="" coords="1130,163,1340,189"/>
+<area shape="poly" id="edge21_Node000013_Node000015" title=" " alt="" coords="1041,109,1199,162,1194,162,1041,114"/>
+<area shape="poly" id="edge25_Node000017_Node000003" title=" " alt="" coords="1139,114,1057,165,1055,160,1134,116"/>
+<area shape="poly" id="edge27_Node000017_Node000009" title=" " alt="" coords="1106,110,891,165,890,159,1101,111"/>
+<area shape="rect" id="Node000018" href="$_word_frequency_analyzer_8cpp.html" title="Implements word counting and byte&#45;based token cleanup." alt="" coords="1765,163,1953,189"/>
+<area shape="poly" id="edge26_Node000017_Node000018" title=" " alt="" coords="1274,104,1515,126,1621,135,1754,152,1800,162,1795,162,1753,157,1620,140,1515,131,1274,110"/>
+<area shape="rect" id="Node000019" href="$_word_frequency_analyzer_test_8cpp.html" title="Tests the public word frequency analyzer interface." alt="" coords="1545,155,1741,197"/>
+<area shape="poly" id="edge28_Node000017_Node000019" title=" " alt="" coords="1265,107,1534,152,1547,157,1542,156,1533,157,1265,112"/>
+</map>

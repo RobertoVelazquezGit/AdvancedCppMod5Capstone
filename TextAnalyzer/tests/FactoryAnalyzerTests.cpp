@@ -69,11 +69,11 @@ int Tests::runFactoryAnalyzerTests() {
     int passed = 0; ///< Number of successful test cases.
     int failed = 0; ///< Number of test cases that threw an exception.
     std::cout << "FactoryAnalyzer tests\n";
-    /**
-     * @brief Executes one case, records its outcome, and lets later cases continue.
-     * @param name Human-readable label printed with the outcome.
-     * @param action Callable containing the test expectations.
-     * @details Reports standard and unknown exceptions as test failures.
+    /*
+     * Executes one case, records its outcome, and lets later cases continue.
+     * name: Human-readable label printed with the outcome.
+     * action: Callable containing the test expectations.
+     * Reports standard and unknown exceptions as test failures.
      */
     const auto run = [&](const char* name, auto action) {
         try {

@@ -1,0 +1,6 @@
+<map id="anonymous_namespace{FileHandlingTests::cpp}::testEmptyExtension" name="anonymous_namespace{FileHandlingTests::cpp}::testEmptyExtension">
+<area shape="rect" id="Node000001" title="Checks that an empty extension selects only files without an extension." alt="" coords="237,29,409,88"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="357,14,345,10,323,8,303,10,290,15,284,21,283,31,279,27,279,19,287,10,302,5,323,3,346,5,362,15"/>
+<area shape="rect" id="Node000002" href="$namespace_tests.html#a06dd780a6ea6699c6b76bab20d3ecc71" title="Runs repeatable FileHandling tests in isolated temporary directories." alt="" coords="5,45,189,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="219,59,189,61,189,56,224,58"/>
+</map>

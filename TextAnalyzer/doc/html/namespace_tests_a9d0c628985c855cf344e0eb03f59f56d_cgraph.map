@@ -1,0 +1,11 @@
+<map id="Tests::runThreadPoolTests" name="Tests::runThreadPoolTests">
+<area shape="rect" id="Node000001" title="Checks task results, ownership, concurrency, and orderly shutdown." alt="" coords="5,152,183,179"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_thread_pool_tests_8cpp_03.html#a92e58a1eabdf49179fbab50fe6f52e2b" title="Provides a plain function for testing mixed argument types." alt="" coords="231,29,393,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,149,238,93,235,97,125,154"/>
+<area shape="rect" id="Node000003" href="$namespaceanonymous__namespace_02_thread_pool_tests_8cpp_03.html#a4e2fcf1ad679d7e615504b90510dfad0" title="Checks an expectation in both Debug and Release builds." alt="" coords="231,136,393,195"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="182,163,218,165,213,166,183,168"/>
+<area shape="rect" id="Node000004" href="$class_thread_pool.html#adc1becb7bf685fdaffcd769d4259a3f7" title="Enqueues a callable and returns a future for its result." alt="" coords="240,219,384,245"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="141,177,253,212,249,215,140,182"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="269,28,270,19,278,10,292,5,312,3,335,5,350,14,345,15,333,10,312,8,293,10,281,15,275,21,274,30"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="269,134,270,126,278,117,292,111,312,109,335,112,350,121,345,121,333,117,312,115,293,117,281,121,275,128,274,137"/>
+</map>

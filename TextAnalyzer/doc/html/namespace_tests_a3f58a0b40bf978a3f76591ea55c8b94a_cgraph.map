@@ -1,0 +1,8 @@
+<map id="Tests::runFactoryAnalyzerTests" name="Tests::runFactoryAnalyzerTests">
+<area shape="rect" id="Node000001" title="Runs factory and ownership checks and reports each result." alt="" coords="5,71,180,113"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_factory_analyzer_tests_8cpp_03.html#a1f64ff5bf47f56a65450a7cb7912e8ef" title="Checks expectations in both Debug and Release builds." alt="" coords="252,29,414,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,77,239,71,234,73,181,83"/>
+<area shape="rect" id="Node000003" href="$class_analyzer_factory.html#ab1d8e42a5dd4d069a6673122f8b0c66b" title="Creates an analyzer of the specified type." alt="" coords="228,112,439,139"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="180,101,220,109,214,109,180,107"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="287,28,287,19,296,10,311,5,333,3,359,5,376,15,371,15,357,11,333,8,312,10,299,15,292,21,291,31"/>
+</map>

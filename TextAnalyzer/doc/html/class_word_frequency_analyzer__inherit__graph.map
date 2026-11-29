@@ -1,0 +1,5 @@
+<map id="WordFrequencyAnalyzer" name="WordFrequencyAnalyzer">
+<area shape="rect" id="Node000001" title="Counts occurrences of words after punctuation removal and lowercasing." alt="" coords="5,80,169,107"/>
+<area shape="rect" id="Node000002" href="$class_text_analyzer.html" title="Abstract base class for text analysis algorithms." alt="" coords="38,5,136,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,46,89,81,85,79,85,50"/>
+</map>

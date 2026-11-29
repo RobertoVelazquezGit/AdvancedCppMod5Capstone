@@ -1,0 +1,7 @@
+<map id="TextAnalyzer.h" name="TextAnalyzer.h">
+<area shape="rect" id="Node000001" title="Declares the abstract interface shared by text analyzers." alt="" coords="8,5,117,32"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,80,48,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="58,31,42,67,37,65,54,34"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="72,80,125,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="70,30,88,66,83,66,67,35"/>
+</map>

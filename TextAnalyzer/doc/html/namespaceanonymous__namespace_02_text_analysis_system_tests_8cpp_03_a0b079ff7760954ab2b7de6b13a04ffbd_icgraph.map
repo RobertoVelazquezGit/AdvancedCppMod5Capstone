@@ -1,0 +1,6 @@
+<map id="anonymous_namespace{TextAnalysisSystemTests::cpp}::testZeroWorkers" name="anonymous_namespace{TextAnalysisSystemTests::cpp}::testZeroWorkers">
+<area shape="rect" id="Node000001" title="Rejects a pool without workers." alt="" coords="253,29,430,88"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="378,15,365,11,341,8,321,10,307,15,301,21,300,31,296,27,296,19,304,10,320,5,341,3,366,5,383,15"/>
+<area shape="rect" id="Node000002" href="$namespace_tests.html#a194ca95967a85512ae0334bccf31fcf7" title="Runs isolated text, file, and batch integration tests." alt="" coords="5,37,205,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="235,59,205,61,205,56,240,58"/>
+</map>

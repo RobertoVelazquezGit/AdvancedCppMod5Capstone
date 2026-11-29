@@ -1,0 +1,21 @@
+<map id="WordFrequencyAnalyzer.cpp" name="WordFrequencyAnalyzer.cpp">
+<area shape="rect" id="Node000001" title="Implements word counting and byte&#45;based token cleanup." alt="" coords="238,5,427,32"/>
+<area shape="rect" id="Node000002" href="$_word_frequency_analyzer_8h.html" title="Declares the word frequency analyzer." alt="" coords="5,80,180,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="289,35,150,77,148,73,292,30"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="203,80,278,107"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="319,31,270,73,266,68,314,34"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="302,80,363,107"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="334,30,335,66,330,63,331,35"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="386,80,455,107"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="348,30,396,70,391,70,347,35"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="479,80,589,107"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="368,30,487,74,482,75,367,35"/>
+<area shape="rect" id="Node000003" href="$_text_analyzer_8h.html" title="Declares the abstract interface shared by text analyzers." alt="" coords="38,155,147,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,105,95,140,90,138,91,110"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="30,229,72,256"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="69,110,48,129,28,156,25,170,26,186,37,216,32,216,21,187,19,170,23,154,44,125,72,105"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="106,229,159,256"/>
+<area shape="poly" id="edge6_Node000002_Node000005" title=" " alt="" coords="114,105,141,125,162,154,165,170,164,187,151,218,147,215,159,186,160,171,157,156,137,129,114,110"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="88,180,68,218,64,214,83,183"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="101,180,121,216,116,215,98,184"/>
+</map>

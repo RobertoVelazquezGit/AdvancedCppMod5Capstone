@@ -126,6 +126,7 @@ namespace {
         void cleanup() { fs::remove_all(path_); }
 
     private:
+        /** @brief Path of the temporary directory owned and cleaned up by this fixture. */
         fs::path path_;
     };
 

@@ -1,0 +1,11 @@
+<map id="ReadabilityAnalyzer.h" name="ReadabilityAnalyzer.h">
+<area shape="rect" id="Node000001" title="Declares an English readability analyzer and its result metrics." alt="" coords="5,5,154,32"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="17,155,59,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="56,35,35,54,15,81,12,96,13,111,24,141,19,142,8,112,6,95,10,79,31,51,59,30"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="93,155,146,181"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="101,30,128,51,149,79,152,96,151,113,138,144,134,140,146,111,147,96,144,81,124,54,101,35"/>
+<area shape="rect" id="Node000004" href="$_text_analyzer_8h.html" title="Declares the abstract interface shared by text analyzers." alt="" coords="25,80,134,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="80,30,82,65,77,64,79,35"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="74,106,55,143,51,140,70,109"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="88,105,108,141,103,141,85,110"/>
+</map>

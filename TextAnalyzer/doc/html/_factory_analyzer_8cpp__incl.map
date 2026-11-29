@@ -1,0 +1,36 @@
+<map id="FactoryAnalyzer.cpp" name="FactoryAnalyzer.cpp">
+<area shape="rect" id="Node000001" title="Implements analyzer creation and analysis delegation." alt="" coords="282,5,424,32"/>
+<area shape="rect" id="Node000002" href="$_factory_analyzer_8h.html" title="Declares the analyzer factory and analysis context." alt="" coords="5,80,133,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="302,35,135,78,133,73,305,30"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="156,80,235,107"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="323,34,238,75,236,71,328,31"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="259,80,311,107"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="343,31,309,71,305,67,339,34"/>
+<area shape="rect" id="Node000009" href="$_readability_analyzer_8h.html" title="Declares an English readability analyzer and its result metrics." alt="" coords="534,80,682,107"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="397,30,551,75,546,76,397,35"/>
+<area shape="rect" id="Node000010" href="$_sentiment_analyzer_8h.html" title="Declares the dictionary&#45;based sentiment analyzer." alt="" coords="706,80,848,107"/>
+<area shape="poly" id="edge14_Node000001_Node000010" title=" " alt="" coords="424,29,693,76,688,78,424,35"/>
+<area shape="rect" id="Node000012" href="$_word_frequency_analyzer_8h.html" title="Declares the word frequency analyzer." alt="" coords="335,80,510,107"/>
+<area shape="poly" id="edge19_Node000001_Node000012" title=" " alt="" coords="366,30,402,69,397,68,364,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="408,229,450,256"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="90,105,154,140,234,179,319,209,396,232,390,232,318,214,232,184,151,145,89,110"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="35,155,103,181"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="70,105,72,139,66,139,68,110"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="474,229,528,256"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="107,105,461,225,458,230,106,110"/>
+<area shape="rect" id="Node000006" href="$_text_analyzer_8h.html" title="Declares the abstract interface shared by text analyzers." alt="" coords="411,155,519,181"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="133,104,397,152,394,156,133,109"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="461,180,444,217,440,213,456,183"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="473,180,490,216,486,214,470,184"/>
+<area shape="poly" id="edge11_Node000009_Node000003" title=" " alt="" coords="601,106,573,144,533,183,499,207,465,227,463,222,496,203,530,179,569,140,597,108"/>
+<area shape="poly" id="edge12_Node000009_Node000005" title=" " alt="" coords="607,105,598,143,578,183,558,205,536,223,534,218,555,201,573,180,593,141,603,109"/>
+<area shape="poly" id="edge13_Node000009_Node000006" title=" " alt="" coords="585,106,505,150,503,145,580,108"/>
+<area shape="poly" id="edge16_Node000010_Node000003" title=" " alt="" coords="781,105,781,145,775,165,763,183,728,211,695,226,662,232,628,231,554,225,512,226,466,232,465,227,512,220,554,220,628,226,661,226,693,221,726,206,759,180,770,163,775,144,777,109"/>
+<area shape="poly" id="edge17_Node000010_Node000005" title=" " alt="" coords="789,105,811,142,815,163,807,183,789,197,762,209,691,226,612,237,543,242,543,237,611,231,690,221,760,204,786,193,803,180,809,163,806,144,786,110"/>
+<area shape="poly" id="edge15_Node000010_Node000006" title=" " alt="" coords="725,107,535,153,534,148,720,108"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="645,155,749,181"/>
+<area shape="poly" id="edge18_Node000010_Node000011" title=" " alt="" coords="765,106,723,147,721,142,761,108"/>
+<area shape="poly" id="edge21_Node000012_Node000003" title=" " alt="" coords="403,106,382,123,365,141,355,160,354,170,357,180,374,203,397,224,392,223,370,207,352,183,349,171,349,159,360,138,379,119,398,108"/>
+<area shape="poly" id="edge22_Node000012_Node000005" title=" " alt="" coords="415,106,399,143,396,162,401,180,424,200,463,223,458,222,421,204,396,183,391,162,394,141,411,109"/>
+<area shape="poly" id="edge20_Node000012_Node000006" title=" " alt="" coords="431,105,453,142,447,141,429,110"/>
+</map>

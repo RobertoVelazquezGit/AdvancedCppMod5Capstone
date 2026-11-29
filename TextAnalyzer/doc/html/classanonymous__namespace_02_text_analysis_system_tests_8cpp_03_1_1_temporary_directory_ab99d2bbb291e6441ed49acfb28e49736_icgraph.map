@@ -1,0 +1,9 @@
+<map id="anonymous_namespace{TextAnalysisSystemTests::cpp}::TemporaryDirectory::TemporaryDirectory" name="anonymous_namespace{TextAnalysisSystemTests::cpp}::TemporaryDirectory::TemporaryDirectory">
+<area shape="rect" id="Node000001" title="Creates and owns a new directory for temporary test files." alt="" coords="253,88,430,163"/>
+<area shape="rect" id="Node000002" href="$classanonymous__namespace_02_text_analysis_system_tests_8cpp_03_1_1_temporary_directory.html#a47b71d2a47ef37b0ea958fc13ffe12c1" title="Prevents replacing ownership through copy assignment." alt="" coords="16,5,194,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="235,90,194,76,194,71,240,88"/>
+<area shape="rect" id="Node000003" href="$namespace_tests.html#a194ca95967a85512ae0334bccf31fcf7" title="Runs isolated text, file, and batch integration tests." alt="" coords="5,104,205,147"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="235,126,206,128,205,123,240,125"/>
+<area shape="rect" id="Node000004" href="$classanonymous__namespace_02_text_analysis_system_tests_8cpp_03_1_1_temporary_directory.html#a2e0c88afa6099cf6cdf5ef165bd819f4" title="Prevents two instances from owning the same directory." alt="" coords="16,171,194,245"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="235,162,195,179,193,174,240,161"/>
+</map>

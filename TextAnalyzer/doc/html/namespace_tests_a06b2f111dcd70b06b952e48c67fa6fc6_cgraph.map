@@ -1,0 +1,12 @@
+<map id="Tests::runWordFrequencyAnalyzerTests" name="Tests::runWordFrequencyAnalyzerTests">
+<area shape="rect" id="Node000001" title="Runs word frequency checks and reports each result." alt="" coords="5,104,227,147"/>
+<area shape="rect" id="Node000002" href="$class_word_frequency_analyzer.html#a4298f60513e44191d1ecacca46c5bdf0" title="Counts normalized words in the supplied text." alt="" coords="289,5,452,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,101,274,58,294,53,289,55,276,62,169,106"/>
+<area shape="rect" id="Node000004" href="$namespaceanonymous__namespace_02_word_frequency_analyzer_test_8cpp_03.html#acf367edf71f1e24950408fad465de4ea" title="Checks an expectation in both Debug and Release builds." alt="" coords="275,96,467,155"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="227,123,262,125,256,126,228,128"/>
+<area shape="rect" id="Node000005" href="$class_word_frequency_analyzer.html#a848588bbd35192684f8e4396d6f187d3" title="Gets the display name of this analyzer." alt="" coords="289,179,452,221"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="192,145,283,173,278,174,191,150"/>
+<area shape="rect" id="Node000003" href="$class_word_frequency_analyzer.html#ae303ced5b288346b4dbda9a4482f22d0" title="Removes punctuation and converts a copy of a word to lowercase." alt="" coords="515,5,678,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="452,24,502,26,497,27,453,29"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="327,94,327,86,335,77,350,71,371,69,394,72,410,81,405,81,393,77,371,75,351,77,338,81,332,88,331,97"/>
+</map>

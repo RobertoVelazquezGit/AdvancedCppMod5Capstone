@@ -1,0 +1,36 @@
+<map id="anonymous_namespace{TextAnalysisSystemTests::cpp}::testBatch" name="anonymous_namespace{TextAnalysisSystemTests::cpp}::testBatch">
+<area shape="rect" id="Node000001" title="Checks reports, extension filtering, non&#45;recursion, and overwrite behavior." alt="" coords="5,308,183,367"/>
+<area shape="poly" id="edge18_Node000001_Node000001" title=" " alt="" coords="50,307,51,298,59,289,73,283,94,281,117,284,133,292,128,294,116,289,94,287,74,289,62,293,55,300,55,308"/>
+<area shape="rect" id="Node000002" href="$class_text_analysis_system.html#a73eff14314692267a32d0961ba8f331b" title="Analyzes matching files and writes one English report per file." alt="" coords="249,196,390,239"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="149,305,266,244,263,248,152,310"/>
+<area shape="rect" id="Node000010" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#a71e3c78f491c6a4fa97dd16905c91b6f" title="Reports a failed expectation in both Debug and Release builds." alt="" coords="472,353,649,412"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="182,317,291,306,350,307,409,315,452,327,494,346,489,346,450,332,407,320,350,312,291,311,184,322"/>
+<area shape="rect" id="Node000011" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#ad505362448af33c7d39536175c40a396" title="Reads generated reports independently of FileHandling." alt="" coords="231,353,408,412"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="182,352,218,361,213,363,183,358"/>
+<area shape="rect" id="Node000013" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#adc201295df5cc0813347aec3e0a14468" title="Writes independent input fixtures, checking stream errors." alt="" coords="231,460,408,519"/>
+<area shape="poly" id="edge19_Node000001_Node000013" title=" " alt="" coords="140,364,264,450,259,452,138,370"/>
+<area shape="rect" id="Node000003" href="$class_text_analysis_system.html#a5341b67adc778063a6a993c4abe9f0fd" title="Reads a text file and delegates to analyzeText()." alt="" coords="490,47,631,89"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="339,194,389,146,421,121,455,99,478,90,473,93,457,104,424,125,392,150,343,197"/>
+<area shape="rect" id="Node000007" href="$class_text_analysis_system.html#a5cbdfc30b8ece6dd7a94212989b8080f" title="Formats available analysis results into an English text report." alt="" coords="490,113,631,156"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="378,193,455,165,479,160,474,162,457,171,381,198"/>
+<area shape="rect" id="Node000008" href="$namespace_file_handling.html#ad0897d536d9dedcfcac730c682b76f80" title="Scans one directory level and filters entries by type and extension." alt="" coords="488,204,634,231"/>
+<area shape="poly" id="edge8_Node000002_Node000008" title=" " alt="" coords="390,215,474,216,470,218,391,220"/>
+<area shape="rect" id="Node000009" href="$namespace_file_handling.html#a6a4943c19b778d78fe196427386775ca" title="Opens the destination in text mode, truncates it, and writes the contents." alt="" coords="473,279,648,305"/>
+<area shape="poly" id="edge10_Node000002_Node000009" title=" " alt="" coords="390,236,503,273,498,274,390,242"/>
+<area shape="rect" id="Node000004" href="$class_text_analysis_system.html#a70070626d999ac43b1113c605177dae6" title="Submits all analyzers to the thread pool and collects their results." alt="" coords="729,5,870,48"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="631,53,716,40,711,43,633,58"/>
+<area shape="rect" id="Node000006" href="$namespace_file_handling.html#a6ab410c1b7566322f31e88c6ee8f8618" title="Reads the file using an input stream and an in&#45;memory buffer." alt="" coords="713,96,886,123"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="631,78,706,92,701,93,632,83"/>
+<area shape="rect" id="Node000005" href="$class_thread_pool.html#adc1becb7bf685fdaffcd769d4259a3f7" title="Enqueues a callable and returns a future for its result." alt="" coords="934,13,1078,40"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="870,24,921,26,916,27,871,29"/>
+<area shape="poly" id="edge6_Node000006_Node000006" title=" " alt="" coords="764,95,758,87,763,78,777,71,800,69,824,72,839,81,833,81,823,77,799,75,778,77,766,81,764,87,769,96"/>
+<area shape="poly" id="edge9_Node000008_Node000008" title=" " alt="" coords="520,203,513,195,518,185,534,179,561,177,590,180,606,189,601,189,588,185,561,183,536,185,522,189,519,195,525,204"/>
+<area shape="poly" id="edge11_Node000009_Node000009" title=" " alt="" coords="520,278,513,270,518,260,534,254,561,252,590,255,606,264,601,264,588,260,561,257,536,259,522,264,519,269,525,279"/>
+<area shape="poly" id="edge13_Node000010_Node000010" title=" " alt="" coords="514,351,515,343,523,334,539,329,561,327,586,329,603,339,598,339,585,335,561,332,540,334,526,339,520,345,519,355"/>
+<area shape="poly" id="edge15_Node000011_Node000010" title=" " alt="" coords="408,380,459,382,454,383,409,385"/>
+<area shape="poly" id="edge17_Node000011_Node000011" title=" " alt="" coords="275,352,276,343,284,334,299,329,319,327,343,329,359,338,353,339,341,334,319,332,300,334,287,339,281,345,280,354"/>
+<area shape="rect" id="Node000012" href="$classanonymous__namespace_02_text_analysis_system_tests_8cpp_03_1_1_temporary_directory.html#a542948b17e9548b6a30218572199faf1" title="Provides the owned temporary directory path." alt="" coords="456,448,665,507"/>
+<area shape="poly" id="edge16_Node000011_Node000012" title=" " alt="" coords="397,410,473,442,467,442,396,415"/>
+<area shape="poly" id="edge20_Node000013_Node000012" title=" " alt="" coords="408,482,443,483,438,483,409,488"/>
+<area shape="poly" id="edge21_Node000013_Node000013" title=" " alt="" coords="276,458,276,450,284,441,299,435,319,433,343,436,359,445,353,445,341,441,319,439,300,441,287,445,281,452,280,461"/>
+</map>

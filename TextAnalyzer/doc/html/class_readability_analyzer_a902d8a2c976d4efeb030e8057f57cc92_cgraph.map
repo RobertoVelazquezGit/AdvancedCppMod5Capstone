@@ -1,0 +1,9 @@
+<map id="ReadabilityAnalyzer::analyze" name="ReadabilityAnalyzer::analyze">
+<area shape="rect" id="Node000001" title="Computes counts and Flesch readability metrics for the supplied text." alt="" coords="5,72,143,115"/>
+<area shape="rect" id="Node000002" href="$class_readability_analyzer.html#a15bd7b76634621349454f8c3800118b6" title="Estimates sentence count using periods, question marks, and exclamation marks." alt="" coords="191,5,328,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,69,186,52,182,55,136,74"/>
+<area shape="rect" id="Node000003" href="$class_readability_analyzer.html#aca1dcb019b9b350b799efe62d10ea06b" title="Estimates the number of English syllables in one word." alt="" coords="191,72,328,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="142,91,178,92,173,94,143,96"/>
+<area shape="rect" id="Node000004" href="$class_readability_analyzer.html#aa5fd1f875cc494f6a11570ad70d1e98e" title="Counts tokens separated by whitespace using stream extraction." alt="" coords="191,139,328,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="135,113,187,132,181,134,135,118"/>
+</map>

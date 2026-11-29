@@ -1,0 +1,15 @@
+<map id="anonymous_namespace{FileHandlingTests::cpp}::testRead" name="anonymous_namespace{FileHandlingTests::cpp}::testRead">
+<area shape="rect" id="Node000001" title="Checks that reading preserves text and line breaks." alt="" coords="5,136,168,195"/>
+<area shape="poly" id="edge8_Node000001_Node000001" title=" " alt="" coords="44,135,45,126,53,117,67,111,87,109,109,112,124,120,119,122,107,117,86,115,68,117,56,121,50,128,49,136"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#af6228c3a6ff3e320a93c08a8005fb895" title="Reports a failed expectation in both Debug and Release builds." alt="" coords="221,29,383,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,133,214,98,228,94,223,97,217,102,147,138"/>
+<area shape="rect" id="Node000003" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#a71fdb3b1d481474b3d0bd8a47ad41be0" title="Creates a file with known contents to prepare a test fixture." alt="" coords="221,136,383,195"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="168,163,208,164,203,166,169,168"/>
+<area shape="rect" id="Node000005" href="$namespace_file_handling.html#a6ab410c1b7566322f31e88c6ee8f8618" title="Reads the file using an input stream and an in&#45;memory buffer." alt="" coords="216,243,388,269"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="159,193,256,235,251,237,157,198"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="260,28,260,19,268,10,282,5,302,3,324,5,340,14,334,15,323,10,302,8,283,10,271,15,265,21,264,30"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="260,134,260,126,268,117,282,111,302,109,324,112,340,121,334,121,323,117,302,115,283,117,271,121,265,128,264,137"/>
+<area shape="rect" id="Node000004" href="$classanonymous__namespace_02_file_handling_tests_8cpp_03_1_1_temporary_directory.html#a62108b8d29a69b214d91c642482f7737" title="Provides the owned temporary directory path." alt="" coords="436,136,637,195"/>
+<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="383,163,423,165,418,166,383,168"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="265,241,259,234,263,224,278,218,302,216,327,219,343,228,337,227,326,224,302,221,279,223,267,228,264,233,270,243"/>
+</map>

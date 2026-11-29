@@ -1,0 +1,13 @@
+<map id="anonymous_namespace{FileHandlingTests::cpp}::testWriteAndRead" name="anonymous_namespace{FileHandlingTests::cpp}::testWriteAndRead">
+<area shape="rect" id="Node000001" title="Checks file creation, contents, and reading back written text." alt="" coords="5,120,168,179"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="44,119,45,110,52,101,66,95,87,93,109,96,124,104,119,106,108,101,86,99,68,101,55,105,49,112,49,120"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#af6228c3a6ff3e320a93c08a8005fb895" title="Reports a failed expectation in both Debug and Release builds." alt="" coords="222,29,384,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,117,220,93,215,96,160,122"/>
+<area shape="rect" id="Node000003" href="$namespace_file_handling.html#a6ab410c1b7566322f31e88c6ee8f8618" title="Reads the file using an input stream and an in&#45;memory buffer." alt="" coords="217,136,390,163"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="168,147,204,149,199,150,169,152"/>
+<area shape="rect" id="Node000004" href="$namespace_file_handling.html#a6a4943c19b778d78fe196427386775ca" title="Opens the destination in text mode, truncates it, and writes the contents." alt="" coords="216,211,391,237"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="169,175,250,204,245,206,168,180"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="261,28,261,19,269,10,283,5,303,3,326,5,341,14,336,15,324,10,303,8,285,10,272,15,266,21,266,30"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="266,135,260,127,265,118,279,111,303,109,329,112,344,121,339,121,328,117,303,115,281,117,268,121,265,127,271,136"/>
+<area shape="poly" id="edge7_Node000004_Node000004" title=" " alt="" coords="266,209,260,202,265,192,279,186,303,184,329,187,344,196,339,195,328,192,303,189,281,191,268,196,265,201,271,211"/>
+</map>

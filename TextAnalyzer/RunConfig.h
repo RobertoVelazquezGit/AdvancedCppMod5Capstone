@@ -76,7 +76,7 @@
  * configuration and workload parameters identical when comparing measurements.
  */
 #ifndef PROFILER_RUN_TESTS
-#define PROFILER_RUN_TESTS 1
+#define PROFILER_RUN_TESTS 0
 #endif
 #if PROFILER_RUN_TESTS != 0 && PROFILER_RUN_TESTS != 1
 #error PROFILER_RUN_TESTS must be 0 or 1

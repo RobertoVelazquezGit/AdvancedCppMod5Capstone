@@ -1,0 +1,17 @@
+<map id="ThreadPool.h" name="ThreadPool.h">
+<area shape="rect" id="Node000001" title="Declares a fixed&#45;size thread pool and its generic task submission API." alt="" coords="407,5,506,32"/>
+<area shape="rect" id="Node000002" href="$_text_analysis_system_8h.html" title="Declares the text analysis system and its owned resources." alt="" coords="224,80,377,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="418,38,329,82,327,77,413,40"/>
+<area shape="rect" id="Node000007" href="$_thread_pool_8cpp.html" title="Implements worker startup, task dispatch, and orderly pool shutdown." alt="" coords="400,80,513,107"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="458,46,459,81,454,78,455,50"/>
+<area shape="rect" id="Node000008" href="$_thread_pool_tests_8cpp.html" title="Tests futures, argument storage, worker concurrency, and shutdown." alt="" coords="537,80,714,107"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="500,36,599,79,593,79,500,41"/>
+<area shape="rect" id="Node000003" href="$_text_analysis_system_8cpp.html" title="Implements parallel text analysis and English report formatting." alt="" coords="5,163,172,189"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="255,115,123,165,121,160,252,110"/>
+<area shape="rect" id="Node000004" href="$main_8cpp_source.html" title=" " alt="" coords="195,163,270,189"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="282,118,244,165,241,160,278,120"/>
+<area shape="rect" id="Node000005" href="$_profiler_tests_8cpp.html" title="Repeatable CPU/allocation workload using the real three analyzers." alt="" coords="294,163,446,189"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="322,116,362,163,357,162,320,121"/>
+<area shape="rect" id="Node000006" href="$_text_analysis_system_tests_8cpp.html" title="Integration tests using the public system API and isolated real files." alt="" coords="471,155,645,197"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="356,109,494,154,489,154,355,114"/>
+</map>

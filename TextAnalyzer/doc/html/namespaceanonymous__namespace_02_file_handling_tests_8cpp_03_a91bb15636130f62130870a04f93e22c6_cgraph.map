@@ -1,0 +1,10 @@
+<map id="anonymous_namespace{FileHandlingTests::cpp}::testWriteMissingParent" name="anonymous_namespace{FileHandlingTests::cpp}::testWriteMissingParent">
+<area shape="rect" id="Node000001" title="Checks that writing with a missing parent throws std::runtime_error." alt="" coords="5,75,195,133"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="55,74,56,64,64,55,79,50,100,48,125,51,141,60,136,61,123,56,100,53,80,55,67,60,60,66,60,75"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#ada46760a8f01060c638d46e4fb569ec4" title="Requires the callable to throw the specified exception type." alt="" coords="249,29,412,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,83,236,77,231,78,196,88"/>
+<area shape="rect" id="Node000003" href="$namespace_file_handling.html#a6a4943c19b778d78fe196427386775ca" title="Opens the destination in text mode, truncates it, and writes the contents." alt="" coords="243,136,418,163"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="195,120,247,132,241,133,195,125"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="285,28,286,19,294,10,309,5,330,3,355,5,371,15,366,15,353,11,330,8,310,10,297,15,291,21,290,31"/>
+<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="291,135,285,127,289,117,305,111,330,109,358,112,374,122,369,121,357,117,330,115,306,117,293,121,290,127,296,137"/>
+</map>

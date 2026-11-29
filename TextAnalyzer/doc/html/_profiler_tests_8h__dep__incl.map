@@ -1,0 +1,7 @@
+<map id="tests/ProfilerTests.h" name="tests/ProfilerTests.h">
+<area shape="rect" id="Node000001" title="Declares the optional deterministic TextAnalysisSystem profiling workload." alt="" coords="41,5,180,32"/>
+<area shape="rect" id="Node000002" href="$main_8cpp_source.html" title=" " alt="" coords="5,80,80,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,43,56,82,52,78,86,44"/>
+<area shape="rect" id="Node000003" href="$_profiler_tests_8cpp.html" title="Repeatable CPU/allocation workload using the real three analyzers." alt="" coords="104,80,256,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="134,41,171,80,165,80,132,46"/>
+</map>

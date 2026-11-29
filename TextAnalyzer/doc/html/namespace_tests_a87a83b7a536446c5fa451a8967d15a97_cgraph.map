@@ -1,0 +1,15 @@
+<map id="Tests::runProfilerTests" name="Tests::runProfilerTests">
+<area shape="rect" id="Node000001" title="Reuses one system for a warm&#45;up and repeated analysis/report calls." alt="" coords="5,129,158,156"/>
+<area shape="rect" id="Node000002" href="$class_text_analysis_system.html#a70070626d999ac43b1113c605177dae6" title="Submits all analyzers to the thread pool and collects their results." alt="" coords="216,5,358,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,127,146,94,204,58,217,53,213,57,207,62,149,98,103,131"/>
+<area shape="rect" id="Node000004" href="$class_text_analysis_system.html#a5cbdfc30b8ece6dd7a94212989b8080f" title="Formats available analysis results into an English text report." alt="" coords="216,72,358,115"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="139,126,203,112,199,116,141,131"/>
+<area shape="rect" id="Node000005" href="$namespaceanonymous__namespace_02_profiler_tests_8cpp_03.html#a7bcbf55f48010b6d1eec58304cdf8a15" title="Builds ASCII input once, with varied tokens and balanced sentiment." alt="" coords="206,163,368,221"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="139,154,193,168,188,170,140,159"/>
+<area shape="rect" id="Node000006" href="$namespaceanonymous__namespace_02_profiler_tests_8cpp_03.html#aa409ac059d181818e0758edb6449da53" title="Checks concrete results without printing a large report." alt="" coords="206,269,368,328"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="102,154,237,258,232,261,100,159"/>
+<area shape="rect" id="Node000003" href="$class_thread_pool.html#adc1becb7bf685fdaffcd769d4259a3f7" title="Enqueues a callable and returns a future for its result." alt="" coords="416,13,560,40"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="357,24,403,26,398,28,358,29"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="247,161,248,152,255,144,268,138,287,136,308,139,322,148,317,148,306,144,287,141,269,143,258,148,253,154,252,164"/>
+<area shape="poly" id="edge7_Node000006_Node000006" title=" " alt="" coords="247,267,248,259,255,250,268,245,287,243,308,245,322,255,317,254,306,250,287,248,269,250,258,255,253,261,252,271"/>
+</map>

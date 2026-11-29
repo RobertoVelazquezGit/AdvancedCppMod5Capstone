@@ -1,0 +1,6 @@
+<map id="anonymous_namespace{FileHandlingTests::cpp}::testEmptyDirectory" name="anonymous_namespace{FileHandlingTests::cpp}::testEmptyDirectory">
+<area shape="rect" id="Node000001" title="Checks that an empty directory produces no matching files." alt="" coords="237,29,404,88"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="354,14,342,10,320,8,301,10,288,15,282,21,281,31,277,27,277,19,285,10,300,5,320,3,344,5,359,15"/>
+<area shape="rect" id="Node000002" href="$namespace_tests.html#a06dd780a6ea6699c6b76bab20d3ecc71" title="Runs repeatable FileHandling tests in isolated temporary directories." alt="" coords="5,45,189,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="219,59,189,61,189,56,224,58"/>
+</map>

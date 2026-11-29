@@ -1,0 +1,5 @@
+<map id="ReadabilityAnalyzer::countSyllables" name="ReadabilityAnalyzer::countSyllables">
+<area shape="rect" id="Node000001" title="Estimates the number of English syllables in one word." alt="" coords="191,5,328,48"/>
+<area shape="rect" id="Node000002" href="$class_readability_analyzer.html#a902d8a2c976d4efeb030e8057f57cc92" title="Computes counts and Flesch readability metrics for the supplied text." alt="" coords="5,5,143,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,27,143,29,143,24,178,26"/>
+</map>

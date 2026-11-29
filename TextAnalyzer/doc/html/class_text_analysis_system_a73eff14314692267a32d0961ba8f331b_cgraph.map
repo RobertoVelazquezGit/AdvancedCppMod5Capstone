@@ -1,0 +1,20 @@
+<map id="TextAnalysisSystem::batchProcess" name="TextAnalysisSystem::batchProcess">
+<area shape="rect" id="Node000001" title="Analyzes matching files and writes one English report per file." alt="" coords="5,155,147,197"/>
+<area shape="rect" id="Node000002" href="$class_text_analysis_system.html#a5341b67adc778063a6a993c4abe9f0fd" title="Reads a text file and delegates to analyzeText()." alt="" coords="212,47,353,89"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,152,147,125,193,99,208,94,204,98,196,104,150,130,109,156"/>
+<area shape="rect" id="Node000006" href="$class_text_analysis_system.html#a5cbdfc30b8ece6dd7a94212989b8080f" title="Formats available analysis results into an English text report." alt="" coords="212,113,353,156"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="146,159,198,150,194,153,148,164"/>
+<area shape="rect" id="Node000007" href="$namespace_file_handling.html#ad0897d536d9dedcfcac730c682b76f80" title="Scans one directory level and filters entries by type and extension." alt="" coords="209,204,356,231"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="147,187,200,199,195,201,147,193"/>
+<area shape="rect" id="Node000008" href="$namespace_file_handling.html#a6a4943c19b778d78fe196427386775ca" title="Opens the destination in text mode, truncates it, and writes the contents." alt="" coords="195,279,370,305"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="116,195,246,269,242,272,115,200"/>
+<area shape="rect" id="Node000003" href="$class_text_analysis_system.html#a70070626d999ac43b1113c605177dae6" title="Submits all analyzers to the thread pool and collects their results." alt="" coords="434,5,575,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="353,52,421,41,416,44,355,57"/>
+<area shape="rect" id="Node000005" href="$namespace_file_handling.html#a6ab410c1b7566322f31e88c6ee8f8618" title="Reads the file using an input stream and an in&#45;memory buffer." alt="" coords="418,96,590,123"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="353,79,416,92,411,93,354,84"/>
+<area shape="rect" id="Node000004" href="$class_thread_pool.html#adc1becb7bf685fdaffcd769d4259a3f7" title="Enqueues a callable and returns a future for its result." alt="" coords="638,13,783,40"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="574,24,625,26,620,27,576,29"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="469,95,463,87,467,78,481,71,504,69,529,72,543,81,538,81,527,77,504,75,483,77,471,81,468,87,474,96"/>
+<area shape="poly" id="edge8_Node000007_Node000007" title=" " alt="" coords="247,203,241,195,245,186,259,179,282,177,307,180,321,189,316,189,305,185,282,183,261,185,249,189,246,195,252,204"/>
+<area shape="poly" id="edge10_Node000008_Node000008" title=" " alt="" coords="247,277,241,270,245,260,259,254,282,252,307,255,321,264,316,263,305,260,282,257,261,259,249,264,246,269,252,279"/>
+</map>

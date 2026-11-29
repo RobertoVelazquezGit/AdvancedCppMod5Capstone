@@ -16,6 +16,7 @@
 #include <unordered_map>
 
 namespace {
+    /** @brief Maps normalized words to occurrence counts in test expectations. */
     using Counts = std::unordered_map<std::string, int>;
 
     /**

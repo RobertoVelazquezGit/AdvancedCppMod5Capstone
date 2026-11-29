@@ -1,0 +1,40 @@
+<map id="FileHandling::writeTextFile" name="FileHandling::writeTextFile">
+<area shape="rect" id="Node000001" title="Opens the destination in text mode, truncates it, and writes the contents." alt="" coords="730,403,906,429"/>
+<area shape="poly" id="edge26_Node000001_Node000001" title=" " alt="" coords="856,388,844,384,818,381,794,383,781,388,778,393,784,403,779,401,772,394,777,384,793,378,818,376,846,379,862,388"/>
+<area shape="rect" id="Node000002" href="$class_text_analysis_system.html#a73eff14314692267a32d0961ba8f331b" title="Analyzes matching files and writes one English report per file." alt="" coords="517,189,658,232"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="800,388,753,319,719,280,681,246,659,233,659,228,684,242,723,276,757,316,805,390"/>
+<area shape="rect" id="Node000008" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#a5058c96b82aef83cbaf11ed22fd37ba2" title="Checks that writing and reading empty text produces an empty file." alt="" coords="506,280,669,339"/>
+<area shape="poly" id="edge14_Node000001_Node000008" title=" " alt="" coords="773,396,681,353,657,342,657,337,683,348,778,395"/>
+<area shape="rect" id="Node000010" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#acc8321996e60adbd4bb129b4bac7f032" title="Checks that overwriting removes all previous contents." alt="" coords="506,387,669,445"/>
+<area shape="poly" id="edge17_Node000001_Node000010" title=" " alt="" coords="712,416,670,419,669,413,717,416"/>
+<area shape="rect" id="Node000011" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#adcdf2744b77408efe39f3dfea501f23e" title="Checks file creation, contents, and reading back written text." alt="" coords="506,493,669,552"/>
+<area shape="poly" id="edge20_Node000001_Node000011" title=" " alt="" coords="776,436,654,495,652,490,771,437"/>
+<area shape="rect" id="Node000012" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#a91bb15636130f62130870a04f93e22c6" title="Checks that writing with a missing parent throws std::runtime_error." alt="" coords="493,600,682,659"/>
+<area shape="poly" id="edge23_Node000001_Node000012" title=" " alt="" coords="799,440,749,501,684,566,637,602,635,597,681,562,745,498,794,443"/>
+<area shape="rect" id="Node000003" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#a616fcfdc857a5877c5b58a1a6d736ee7" title="Checks reports, extension filtering, non&#45;recursion, and overwrite behavior." alt="" coords="260,29,438,88"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="549,179,501,141,444,102,424,91,423,86,446,98,504,137,554,179"/>
+<area shape="rect" id="Node000005" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#a69ee143f7112353006e966a1769c76e6" title="Propagates batch setup errors and rejects input/output aliases." alt="" coords="260,136,438,195"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="499,195,439,185,437,180,504,194"/>
+<area shape="rect" id="Node000006" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#acf12ddf58e9da50e6de1d5170f634404" title="A blocked report destination does not prevent other reports being saved." alt="" coords="253,243,445,301"/>
+<area shape="poly" id="edge8_Node000002_Node000006" title=" " alt="" coords="500,234,447,250,444,245,505,231"/>
+<area shape="rect" id="Node000007" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#a29113012a1b6ffa0ef4716867f0c452e" title="Prepares the output directory even when the filter matches no files." alt="" coords="260,349,438,408"/>
+<area shape="poly" id="edge11_Node000002_Node000007" title=" " alt="" coords="501,239,495,246,479,262,470,278,462,296,447,315,402,351,399,347,443,311,457,293,465,276,475,259,491,242,505,235"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="386,16,373,11,349,8,328,10,314,15,308,21,307,30,302,28,303,19,312,10,327,5,349,3,374,5,391,14"/>
+<area shape="rect" id="Node000004" href="$namespace_tests.html#a194ca95967a85512ae0334bccf31fcf7" title="Runs isolated text, file, and batch integration tests." alt="" coords="5,197,205,240"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="258,98,254,102,185,152,131,198,127,195,182,147,251,98,262,94"/>
+<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="243,190,207,199,203,195,247,186"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="386,122,373,117,349,115,328,117,314,121,308,128,307,136,302,135,303,125,312,117,327,111,349,109,374,112,391,121"/>
+<area shape="poly" id="edge9_Node000006_Node000004" title=" " alt="" coords="235,249,206,243,204,238,240,246"/>
+<area shape="poly" id="edge10_Node000006_Node000006" title=" " alt="" coords="386,229,373,224,349,221,328,223,314,228,308,234,307,243,302,241,303,232,312,223,327,218,349,216,374,219,391,228"/>
+<area shape="poly" id="edge12_Node000007_Node000004" title=" " alt="" coords="288,342,139,243,139,238,292,339"/>
+<area shape="poly" id="edge13_Node000007_Node000007" title=" " alt="" coords="386,335,373,331,349,328,328,330,314,335,308,341,307,350,302,348,303,339,312,330,327,325,349,323,374,325,391,335"/>
+<area shape="poly" id="edge16_Node000008_Node000008" title=" " alt="" coords="623,266,611,261,588,259,568,261,554,265,548,272,547,281,543,278,543,270,552,261,566,255,588,253,612,256,628,265"/>
+<area shape="rect" id="Node000009" href="$namespace_tests.html#a06dd780a6ea6699c6b76bab20d3ecc71" title="Runs repeatable FileHandling tests in isolated temporary directories." alt="" coords="257,448,440,475"/>
+<area shape="poly" id="edge15_Node000008_Node000009" title=" " alt="" coords="499,346,495,353,480,370,471,387,463,404,447,422,422,438,397,450,394,445,420,433,443,418,458,401,467,384,475,367,491,349,495,349"/>
+<area shape="poly" id="edge18_Node000010_Node000009" title=" " alt="" coords="489,435,424,450,422,445,494,433"/>
+<area shape="poly" id="edge19_Node000010_Node000010" title=" " alt="" coords="623,372,611,368,588,365,568,367,554,372,548,378,547,388,543,385,543,376,552,367,566,362,588,360,612,363,628,372"/>
+<area shape="poly" id="edge21_Node000011_Node000009" title=" " alt="" coords="489,499,404,478,404,473,495,498"/>
+<area shape="poly" id="edge22_Node000011_Node000011" title=" " alt="" coords="623,479,611,475,588,472,568,474,554,479,548,485,547,495,543,491,543,483,552,474,566,469,588,467,612,469,628,479"/>
+<area shape="poly" id="edge24_Node000012_Node000009" title=" " alt="" coords="529,590,491,566,368,478,370,472,495,562,534,591"/>
+<area shape="poly" id="edge25_Node000012_Node000012" title=" " alt="" coords="623,585,611,581,588,579,568,581,554,585,548,592,547,602,543,598,543,590,552,581,566,575,588,573,612,576,628,586"/>
+</map>

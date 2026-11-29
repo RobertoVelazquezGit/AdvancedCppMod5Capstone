@@ -1,0 +1,5 @@
+<map id="SentimentAnalyzer" name="SentimentAnalyzer">
+<area shape="rect" id="Node000001" title="Scores text using built&#45;in positive and negative English word lists." alt="" coords="5,80,137,107"/>
+<area shape="rect" id="Node000002" href="$class_text_analyzer.html" title="Abstract base class for text analysis algorithms." alt="" coords="22,5,120,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="73,46,74,80,68,79,69,50"/>
+</map>

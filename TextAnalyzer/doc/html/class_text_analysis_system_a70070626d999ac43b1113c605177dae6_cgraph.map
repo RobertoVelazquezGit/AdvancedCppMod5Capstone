@@ -1,0 +1,5 @@
+<map id="TextAnalysisSystem::analyzeText" name="TextAnalysisSystem::analyzeText">
+<area shape="rect" id="Node000001" title="Submits all analyzers to the thread pool and collects their results." alt="" coords="5,5,147,48"/>
+<area shape="rect" id="Node000002" href="$class_thread_pool.html#adc1becb7bf685fdaffcd769d4259a3f7" title="Enqueues a callable and returns a future for its result." alt="" coords="195,13,339,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,24,182,26,177,27,147,29"/>
+</map>

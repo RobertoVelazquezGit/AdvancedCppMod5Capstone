@@ -1,0 +1,18 @@
+<map id="anonymous_namespace{FileHandlingTests::cpp}::testOverwrite" name="anonymous_namespace{FileHandlingTests::cpp}::testOverwrite">
+<area shape="rect" id="Node000001" title="Checks that overwriting removes all previous contents." alt="" coords="5,181,168,240"/>
+<area shape="poly" id="edge8_Node000001_Node000001" title=" " alt="" coords="44,181,45,171,52,162,66,157,87,155,109,157,124,166,119,167,108,162,86,160,68,162,55,167,49,173,49,181"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#af6228c3a6ff3e320a93c08a8005fb895" title="Reports a failed expectation in both Debug and Release builds." alt="" coords="222,29,384,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,179,161,138,214,98,224,94,220,98,217,102,164,143,119,183"/>
+<area shape="rect" id="Node000003" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#a71fdb3b1d481474b3d0bd8a47ad41be0" title="Creates a file with known contents to prepare a test fixture." alt="" coords="222,136,384,195"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="167,191,209,184,204,187,169,196"/>
+<area shape="rect" id="Node000005" href="$namespace_file_handling.html#a6ab410c1b7566322f31e88c6ee8f8618" title="Reads the file using an input stream and an in&#45;memory buffer." alt="" coords="217,243,390,269"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="168,225,224,238,218,240,168,230"/>
+<area shape="rect" id="Node000006" href="$namespace_file_handling.html#a6a4943c19b778d78fe196427386775ca" title="Opens the destination in text mode, truncates it, and writes the contents." alt="" coords="216,317,391,344"/>
+<area shape="poly" id="edge9_Node000001_Node000006" title=" " alt="" coords="142,238,267,308,262,311,141,243"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="261,28,261,19,269,10,283,5,303,3,326,5,341,14,336,15,324,10,303,8,285,10,272,15,266,21,266,30"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="261,135,261,126,269,117,283,111,303,109,326,112,341,121,336,121,324,117,303,115,285,117,272,121,266,128,266,137"/>
+<area shape="rect" id="Node000004" href="$classanonymous__namespace_02_file_handling_tests_8cpp_03_1_1_temporary_directory.html#a62108b8d29a69b214d91c642482f7737" title="Provides the owned temporary directory path." alt="" coords="439,136,640,195"/>
+<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="385,163,426,165,421,166,386,168"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="266,242,260,234,265,224,279,218,303,216,329,219,344,227,339,227,328,224,303,221,281,223,268,228,265,233,271,243"/>
+<area shape="poly" id="edge10_Node000006_Node000006" title=" " alt="" coords="266,316,260,309,265,299,279,293,303,291,329,293,344,302,339,302,328,298,303,296,281,298,268,303,265,308,271,318"/>
+</map>

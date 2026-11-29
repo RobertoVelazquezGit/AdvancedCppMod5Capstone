@@ -1,0 +1,10 @@
+<map id="anonymous_namespace{FileHandlingTests::cpp}::testMissingFile" name="anonymous_namespace{FileHandlingTests::cpp}::testMissingFile">
+<area shape="rect" id="Node000001" title="Checks that reading a missing file throws std::runtime_error." alt="" coords="5,75,168,133"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="44,74,45,64,53,56,67,50,87,48,109,51,124,59,119,60,107,56,86,53,68,55,56,60,50,66,49,75"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#ada46760a8f01060c638d46e4fb569ec4" title="Requires the callable to throw the specified exception type." alt="" coords="221,29,383,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,84,208,78,203,80,169,89"/>
+<area shape="rect" id="Node000003" href="$namespace_file_handling.html#a6ab410c1b7566322f31e88c6ee8f8618" title="Reads the file using an input stream and an in&#45;memory buffer." alt="" coords="216,136,388,163"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="168,118,223,132,218,133,168,124"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="260,28,260,19,268,10,282,5,302,3,324,5,340,15,334,15,323,10,302,8,283,10,271,15,265,21,264,30"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="265,135,259,127,263,118,278,111,302,109,327,112,343,121,337,120,326,117,302,115,279,117,267,121,264,127,270,137"/>
+</map>

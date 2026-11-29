@@ -1,0 +1,10 @@
+<map id="anonymous_namespace{FileHandlingTests::cpp}::testEmptyDirectory" name="anonymous_namespace{FileHandlingTests::cpp}::testEmptyDirectory">
+<area shape="rect" id="Node000001" title="Checks that an empty directory produces no matching files." alt="" coords="5,75,173,133"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="47,74,48,64,55,56,69,50,89,48,111,51,126,59,121,60,110,56,89,53,71,55,59,60,53,66,52,75"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#af6228c3a6ff3e320a93c08a8005fb895" title="Reports a failed expectation in both Debug and Release builds." alt="" coords="221,29,383,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,84,208,78,203,80,174,89"/>
+<area shape="rect" id="Node000003" href="$namespace_file_handling.html#ad0897d536d9dedcfcac730c682b76f80" title="Scans one directory level and filters entries by type and extension." alt="" coords="229,136,375,163"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="173,119,224,132,218,132,173,124"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="260,28,261,19,268,10,282,5,302,3,324,5,339,15,334,15,323,10,302,8,283,10,271,15,266,21,265,30"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="266,135,259,127,264,118,278,111,302,109,327,112,342,121,337,120,326,117,302,115,280,117,267,121,265,127,270,137"/>
+</map>

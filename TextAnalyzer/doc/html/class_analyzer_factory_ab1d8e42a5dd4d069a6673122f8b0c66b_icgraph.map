@@ -1,0 +1,7 @@
+<map id="AnalyzerFactory::createAnalyzer" name="AnalyzerFactory::createAnalyzer">
+<area shape="rect" id="Node000001" title="Creates an analyzer of the specified type." alt="" coords="228,47,439,73"/>
+<area shape="rect" id="Node000002" href="$namespace_tests.html#a3f58a0b40bf978a3f76591ea55c8b94a" title="Runs factory and ownership checks and reports each result." alt="" coords="5,5,180,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="214,44,180,41,180,36,220,43"/>
+<area shape="rect" id="Node000003" href="$class_text_analysis_system.html#abd95f0c2b9c442024ad5c35ce1c839aa" title="Starts the thread pool and creates the three default analyzers." alt="" coords="18,72,167,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="215,77,168,86,167,80,220,76"/>
+</map>

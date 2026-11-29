@@ -1,0 +1,7 @@
+<map id="tests/ReadabilityAnalyzerTests.h" name="tests/ReadabilityAnalyzerTests.h">
+<area shape="rect" id="Node000001" title="Declares the optional readability test suite." alt="" coords="31,5,201,48"/>
+<area shape="rect" id="Node000002" href="$main_8cpp_source.html" title=" " alt="" coords="5,104,80,131"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="92,60,55,105,51,102,87,60"/>
+<area shape="rect" id="Node000003" href="$_readability_analyzer_tests_8cpp.html" title="Tests readability counts, scores, and the public analyzer contract." alt="" coords="104,96,274,139"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="144,58,175,96,170,96,142,63"/>
+</map>

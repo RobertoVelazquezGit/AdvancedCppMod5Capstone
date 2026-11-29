@@ -1,0 +1,13 @@
+<map id="anonymous_namespace{TextAnalysisSystemTests::cpp}::expectThrows" name="anonymous_namespace{TextAnalysisSystemTests::cpp}::expectThrows">
+<area shape="rect" id="Node000001" title="Requires the callable to throw the specified exception type." alt="" coords="478,83,655,141"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="601,68,589,64,567,61,547,63,534,68,528,74,527,84,523,81,523,72,531,64,546,58,567,56,590,59,606,68"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#a69ee143f7112353006e966a1769c76e6" title="Propagates batch setup errors and rejects input/output aliases." alt="" coords="253,29,430,88"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="461,88,430,82,431,77,466,87"/>
+<area shape="rect" id="Node000004" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#a0b079ff7760954ab2b7de6b13a04ffbd" title="Rejects a pool without workers." alt="" coords="253,136,430,195"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="466,136,431,147,430,142,461,137"/>
+<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="375,15,363,10,341,8,322,10,309,15,303,21,302,30,297,28,298,19,306,10,321,5,341,3,365,5,381,14"/>
+<area shape="rect" id="Node000003" href="$namespace_tests.html#a194ca95967a85512ae0334bccf31fcf7" title="Runs isolated text, file, and batch integration tests." alt="" coords="5,91,205,133"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="235,83,203,93,201,88,240,81"/>
+<area shape="poly" id="edge6_Node000004_Node000003" title=" " alt="" coords="235,142,202,137,202,131,240,142"/>
+<area shape="poly" id="edge7_Node000004_Node000004" title=" " alt="" coords="375,121,363,117,341,115,322,117,309,121,303,128,302,137,298,134,298,126,306,117,321,111,341,109,365,112,381,121"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="WordFrequencyAnalyzer::analyze" name="WordFrequencyAnalyzer::analyze">
+<area shape="rect" id="Node000001" title="Counts normalized words in the supplied text." alt="" coords="5,5,169,48"/>
+<area shape="rect" id="Node000002" href="$class_word_frequency_analyzer.html#ae303ced5b288346b4dbda9a4482f22d0" title="Removes punctuation and converts a copy of a word to lowercase." alt="" coords="217,5,380,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="169,24,204,26,198,27,169,29"/>
+</map>

@@ -1,0 +1,10 @@
+<map id="anonymous_namespace{SentimentAnalizerTest::cpp}::check" name="anonymous_namespace{SentimentAnalizerTest::cpp}::check">
+<area shape="rect" id="Node000001" title="Checks an expectation in Debug and Release builds." alt="" coords="453,63,615,121"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="566,47,555,44,534,41,516,43,504,48,498,54,497,64,493,61,493,52,501,44,515,38,534,36,556,39,571,48"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_sentiment_analizer_test_8cpp_03.html#af8d1712d63472edddebe27a4deb87cbd" title="Checks a finite result with absolute error strictly below 1e&#45;6." alt="" coords="243,29,405,88"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="435,77,405,74,406,69,440,77"/>
+<area shape="rect" id="Node000003" href="$namespace_tests.html#a66e37d4dcbff0af303f298e9bb615288" title="Runs sentiment checks and reports each result." alt="" coords="5,71,195,113"/>
+<area shape="poly" id="edge5_Node000001_Node000003" title=" " alt="" coords="434,99,405,103,243,103,195,101,195,95,243,97,405,97,440,99"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="356,14,344,10,324,8,306,10,294,15,288,21,287,31,283,27,283,19,291,10,304,5,324,3,346,5,361,15"/>
+<area shape="poly" id="edge4_Node000002_Node000003" title=" " alt="" coords="224,74,196,80,195,75,229,73"/>
+</map>

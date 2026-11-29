@@ -1,0 +1,20 @@
+<map id="TextAnalysisSystem::batchProcess" name="TextAnalysisSystem::batchProcess">
+<area shape="rect" id="Node000001" title="Analyzes matching files and writes one English report per file." alt="" coords="493,197,634,240"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#a616fcfdc857a5877c5b58a1a6d736ee7" title="Checks reports, extension filtering, non&#45;recursion, and overwrite behavior." alt="" coords="260,29,438,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="533,185,493,144,443,102,426,91,426,86,447,98,497,140,538,186"/>
+<area shape="rect" id="Node000004" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#a69ee143f7112353006e966a1769c76e6" title="Propagates batch setup errors and rejects input/output aliases." alt="" coords="260,136,438,195"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="476,198,438,190,438,185,481,197"/>
+<area shape="rect" id="Node000005" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#acf12ddf58e9da50e6de1d5170f634404" title="A blocked report destination does not prevent other reports being saved." alt="" coords="253,243,445,301"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="475,241,446,251,445,245,481,239"/>
+<area shape="rect" id="Node000006" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#a29113012a1b6ffa0ef4716867f0c452e" title="Prepares the output directory even when the filter matches no files." alt="" coords="260,349,438,408"/>
+<area shape="poly" id="edge10_Node000001_Node000006" title=" " alt="" coords="528,249,447,315,396,351,394,346,443,311,523,251"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="381,15,370,10,349,8,330,10,318,15,312,21,312,30,307,28,307,19,315,10,329,5,349,3,371,5,387,14"/>
+<area shape="rect" id="Node000003" href="$namespace_tests.html#a194ca95967a85512ae0334bccf31fcf7" title="Runs isolated text, file, and batch integration tests." alt="" coords="5,197,205,240"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="258,97,254,102,185,152,131,199,127,195,182,147,251,98,262,94"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="243,189,206,199,204,194,247,187"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="381,122,370,117,349,115,330,117,318,121,312,128,311,137,307,135,307,126,315,117,329,111,349,109,371,112,387,121"/>
+<area shape="poly" id="edge8_Node000005_Node000003" title=" " alt="" coords="235,248,206,243,205,238,240,247"/>
+<area shape="poly" id="edge9_Node000005_Node000005" title=" " alt="" coords="381,228,370,224,349,221,330,223,318,228,312,234,311,244,307,241,307,232,315,224,329,218,349,216,371,219,387,228"/>
+<area shape="poly" id="edge11_Node000006_Node000003" title=" " alt="" coords="288,342,138,243,140,238,292,339"/>
+<area shape="poly" id="edge12_Node000006_Node000006" title=" " alt="" coords="381,334,370,330,349,328,330,330,318,335,312,341,311,351,307,347,307,339,315,330,329,325,349,323,371,325,387,335"/>
+</map>

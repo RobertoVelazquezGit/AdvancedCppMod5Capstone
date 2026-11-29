@@ -1,0 +1,5 @@
+<map id="ReadabilityAnalyzer" name="ReadabilityAnalyzer">
+<area shape="rect" id="Node000001" title="Estimates English readability using Flesch formulas." alt="" coords="5,80,143,107"/>
+<area shape="rect" id="Node000002" href="$class_text_analyzer.html" title="Abstract base class for text analysis algorithms." alt="" coords="25,5,123,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,46,77,80,71,79,72,50"/>
+</map>

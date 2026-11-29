@@ -1,0 +1,5 @@
+<map id="WordFrequencyAnalyzer::getName" name="WordFrequencyAnalyzer::getName">
+<area shape="rect" id="Node000001" title="Gets the display name of this analyzer." alt="" coords="275,5,438,48"/>
+<area shape="rect" id="Node000002" href="$namespace_tests.html#a06b2f111dcd70b06b952e48c67fa6fc6" title="Runs word frequency checks and reports each result." alt="" coords="5,5,227,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="257,27,227,29,227,24,262,27"/>
+</map>

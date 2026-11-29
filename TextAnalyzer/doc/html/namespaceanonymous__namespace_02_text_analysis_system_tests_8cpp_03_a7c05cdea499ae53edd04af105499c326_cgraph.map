@@ -1,0 +1,21 @@
+<map id="anonymous_namespace{TextAnalysisSystemTests::cpp}::testMissingFile" name="anonymous_namespace{TextAnalysisSystemTests::cpp}::testMissingFile">
+<area shape="rect" id="Node000001" title="Checks a missing file returns no results and the system remains usable." alt="" coords="5,85,183,144"/>
+<area shape="poly" id="edge9_Node000001_Node000001" title=" " alt="" coords="50,85,51,75,59,66,73,61,94,59,117,61,133,70,128,71,116,66,94,64,74,66,62,71,55,77,55,85"/>
+<area shape="rect" id="Node000002" href="$class_text_analysis_system.html#a5341b67adc778063a6a993c4abe9f0fd" title="Reads a text file and delegates to analyzeText()." alt="" coords="249,64,390,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,101,236,95,231,98,184,106"/>
+<area shape="rect" id="Node000003" href="$class_text_analysis_system.html#a70070626d999ac43b1113c605177dae6" title="Submits all analyzers to the thread pool and collects their results." alt="" coords="474,5,615,48"/>
+<area shape="poly" id="edge6_Node000001_Node000003" title=" " alt="" coords="147,83,187,64,230,49,289,37,349,29,461,24,456,27,349,34,290,42,231,55,189,69,150,87"/>
+<area shape="rect" id="Node000006" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#a71e3c78f491c6a4fa97dd16905c91b6f" title="Reports a failed expectation in both Debug and Release builds." alt="" coords="456,188,633,247"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="183,123,292,141,409,167,454,183,449,183,407,172,291,146,183,129"/>
+<area shape="rect" id="Node000007" href="$namespaceanonymous__namespace_02_text_analysis_system_tests_8cpp_03.html#a43a41f46aee3d65a31c8ada414ba4e89" title="Checks all three payload types and independently calculated values." alt="" coords="231,205,408,264"/>
+<area shape="poly" id="edge10_Node000001_Node000007" title=" " alt="" coords="152,142,252,197,247,199,150,147"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="390,64,461,48,456,50,391,69"/>
+<area shape="rect" id="Node000005" href="$namespace_file_handling.html#a6ab410c1b7566322f31e88c6ee8f8618" title="Reads the file using an input stream and an in&#45;memory buffer." alt="" coords="458,96,631,123"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="390,90,446,98,441,99,391,96"/>
+<area shape="rect" id="Node000004" href="$class_thread_pool.html#adc1becb7bf685fdaffcd769d4259a3f7" title="Enqueues a callable and returns a future for its result." alt="" coords="681,13,826,40"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="615,24,668,26,663,27,616,29"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="509,95,503,87,507,78,522,71,545,69,570,72,584,81,579,81,568,77,545,75,523,77,511,81,508,87,514,96"/>
+<area shape="poly" id="edge8_Node000006_Node000006" title=" " alt="" coords="504,186,504,178,512,169,525,163,545,161,567,164,581,174,576,173,565,169,545,167,527,168,515,173,509,180,508,189"/>
+<area shape="poly" id="edge11_Node000007_Node000006" title=" " alt="" coords="408,225,443,225,438,226,408,231"/>
+<area shape="poly" id="edge12_Node000007_Node000007" title=" " alt="" coords="276,203,276,195,284,186,299,181,319,179,343,181,359,191,353,190,341,186,319,184,300,186,287,191,281,197,280,207"/>
+</map>

@@ -1,0 +1,31 @@
+<map id="tests/FileHandlingTests.cpp" name="tests/FileHandlingTests.cpp">
+<area shape="rect" id="Node000001" title="Implements isolated filesystem tests enabled by FILE_HANDLING_RUN_TESTS." alt="" coords="576,5,760,32"/>
+<area shape="rect" id="Node000002" href="$_run_config_8h_source.html" title=" " alt="" coords="5,80,112,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="573,29,374,51,128,82,127,77,374,46,578,27"/>
+<area shape="rect" id="Node000003" href="$_file_handling_tests_8h.html" title="Declares the optional FileHandling test suite entry point." alt="" coords="136,80,272,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="585,35,288,82,287,76,588,30"/>
+<area shape="rect" id="Node000004" href="$_file_handling_8h_source.html" title=" " alt="" coords="347,80,463,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="625,32,467,78,465,73,619,33"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="334,155,388,181"/>
+<area shape="poly" id="edge13_Node000001_Node000005" title=" " alt="" coords="573,24,505,33,434,43,373,59,351,70,337,82,330,95,331,110,345,143,340,141,326,111,325,94,332,78,349,65,372,54,433,38,505,27,578,23"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="420,155,478,181"/>
+<area shape="poly" id="edge15_Node000001_Node000006" title=" " alt="" coords="628,32,577,54,528,82,495,112,468,144,465,140,491,109,525,78,575,50,623,33"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="539,80,613,107"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="654,32,605,73,602,68,649,34"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="638,80,698,107"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="670,31,670,66,666,63,666,35"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="722,80,803,107"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="685,30,737,71,731,70,684,35"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="827,80,892,107"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="702,30,815,74,810,74,701,35"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="916,80,988,107"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="718,30,904,79,898,79,718,35"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="1012,80,1073,107"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="750,30,864,50,999,79,994,80,863,55,750,35"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="1097,80,1175,107"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="760,28,907,48,1084,79,1078,79,906,53,760,33"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="1199,80,1296,107"/>
+<area shape="poly" id="edge14_Node000001_Node000014" title=" " alt="" coords="760,26,951,46,1186,80,1181,80,950,51,760,31"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="400,106,378,143,375,139,395,109"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="414,105,436,142,431,140,412,110"/>
+</map>

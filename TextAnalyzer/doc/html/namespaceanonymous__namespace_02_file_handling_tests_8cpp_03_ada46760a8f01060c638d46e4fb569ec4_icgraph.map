@@ -1,0 +1,17 @@
+<map id="anonymous_namespace{FileHandlingTests::cpp}::expectThrows" name="anonymous_namespace{FileHandlingTests::cpp}::expectThrows">
+<area shape="rect" id="Node000001" title="Requires the callable to throw the specified exception type." alt="" coords="474,136,636,195"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="589,121,577,117,555,115,536,117,523,121,517,128,516,137,512,134,512,126,520,117,535,111,555,109,579,112,594,121"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#af9c0436a5b78cba347ecfa60b7777f2d" title="Checks that listing a missing directory throws std::filesystem::filesystem_error." alt="" coords="244,29,418,88"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="481,129,425,102,401,91,401,86,427,98,486,128"/>
+<area shape="rect" id="Node000004" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#abbc2725bba68747cced834f45bd20a3c" title="Checks that reading a missing file throws std::runtime_error." alt="" coords="250,136,412,195"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="456,166,413,168,413,163,461,165"/>
+<area shape="rect" id="Node000005" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#a91bb15636130f62130870a04f93e22c6" title="Checks that writing with a missing parent throws std::runtime_error." alt="" coords="237,243,426,301"/>
+<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="481,201,396,245,394,240,476,203"/>
+<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="365,15,353,10,331,8,312,10,299,15,293,21,292,30,287,28,288,19,296,10,311,5,331,3,355,5,371,14"/>
+<area shape="rect" id="Node000003" href="$namespace_tests.html#a06dd780a6ea6699c6b76bab20d3ecc71" title="Runs repeatable FileHandling tests in isolated temporary directories." alt="" coords="5,152,189,179"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="246,96,238,102,129,154,126,149,236,98,251,93"/>
+<area shape="poly" id="edge6_Node000004_Node000003" title=" " alt="" coords="232,166,190,168,189,163,237,164"/>
+<area shape="poly" id="edge7_Node000004_Node000004" title=" " alt="" coords="365,121,353,117,331,115,312,117,299,121,293,128,292,137,288,134,288,126,296,117,311,111,331,109,355,112,371,121"/>
+<area shape="poly" id="edge9_Node000005_Node000003" title=" " alt="" coords="249,237,128,182,129,177,254,234"/>
+<area shape="poly" id="edge10_Node000005_Node000005" title=" " alt="" coords="365,228,353,224,331,221,312,223,299,228,293,234,292,244,288,241,288,232,296,224,311,218,331,216,355,219,371,228"/>
+</map>

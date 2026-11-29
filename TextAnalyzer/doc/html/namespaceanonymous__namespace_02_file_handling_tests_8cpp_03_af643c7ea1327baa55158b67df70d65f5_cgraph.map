@@ -1,0 +1,15 @@
+<map id="anonymous_namespace{FileHandlingTests::cpp}::testEmptyExtension" name="anonymous_namespace{FileHandlingTests::cpp}::testEmptyExtension">
+<area shape="rect" id="Node000001" title="Checks that an empty extension selects only files without an extension." alt="" coords="5,136,178,195"/>
+<area shape="poly" id="edge8_Node000001_Node000001" title=" " alt="" coords="49,135,50,126,58,117,72,111,92,109,114,112,129,120,124,122,112,117,91,115,73,117,61,121,55,128,54,136"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#af6228c3a6ff3e320a93c08a8005fb895" title="Reports a failed expectation in both Debug and Release builds." alt="" coords="226,29,388,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,133,234,94,230,97,154,138"/>
+<area shape="rect" id="Node000003" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#a71fdb3b1d481474b3d0bd8a47ad41be0" title="Creates a file with known contents to prepare a test fixture." alt="" coords="226,136,388,195"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="178,163,212,165,207,166,179,168"/>
+<area shape="rect" id="Node000005" href="$namespace_file_handling.html#ad0897d536d9dedcfcac730c682b76f80" title="Scans one directory level and filters entries by type and extension." alt="" coords="234,243,380,269"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="164,193,262,235,256,237,162,198"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="265,28,265,19,273,10,287,5,307,3,329,5,345,14,339,15,328,10,307,8,288,10,276,15,270,21,269,30"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="265,134,265,126,273,117,287,111,307,109,329,112,345,121,339,121,328,117,307,115,288,117,276,121,270,128,269,137"/>
+<area shape="rect" id="Node000004" href="$classanonymous__namespace_02_file_handling_tests_8cpp_03_1_1_temporary_directory.html#a62108b8d29a69b214d91c642482f7737" title="Provides the owned temporary directory path." alt="" coords="436,136,637,195"/>
+<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="388,163,423,165,418,166,389,168"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="270,241,264,234,268,224,283,218,307,216,332,219,348,228,342,227,331,224,307,221,284,223,272,228,269,233,275,243"/>
+</map>

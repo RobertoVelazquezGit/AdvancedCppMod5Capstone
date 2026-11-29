@@ -1,0 +1,10 @@
+<map id="anonymous_namespace{FileHandlingTests::cpp}::testMissingDirectory" name="anonymous_namespace{FileHandlingTests::cpp}::testMissingDirectory">
+<area shape="rect" id="Node000001" title="Checks that listing a missing directory throws std::filesystem::filesystem_error." alt="" coords="5,75,180,133"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="50,74,51,64,58,56,72,50,93,48,115,51,130,59,125,60,114,56,92,53,74,55,61,60,56,66,55,75"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02_file_handling_tests_8cpp_03.html#ada46760a8f01060c638d46e4fb569ec4" title="Requires the callable to throw the specified exception type." alt="" coords="228,29,390,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="179,83,215,78,210,80,181,88"/>
+<area shape="rect" id="Node000003" href="$namespace_file_handling.html#ad0897d536d9dedcfcac730c682b76f80" title="Scans one directory level and filters entries by type and extension." alt="" coords="236,136,382,163"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="180,120,230,132,224,132,180,125"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="266,28,267,19,275,10,289,5,309,3,331,5,347,15,342,15,330,10,309,8,290,10,278,15,272,21,271,30"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="272,135,266,127,270,118,285,111,309,109,335,112,350,121,344,120,333,117,309,115,286,117,274,121,271,127,277,137"/>
+</map>

@@ -35,5 +35,6 @@ public:
     std::any analyze(const std::string& text);
 
 private:
+    /** @brief Exclusively owned analyzer; must be non-null before analyze(). */
     std::unique_ptr<TextAnalyzer> analyzer_;
 };

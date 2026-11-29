@@ -1,0 +1,6 @@
+<map id="anonymous_namespace{ProfilerTests::cpp}::makeProfilerText" name="anonymous_namespace{ProfilerTests::cpp}::makeProfilerText">
+<area shape="rect" id="Node000001" title="Builds ASCII input once, with varied tokens and balanced sentiment." alt="" coords="206,29,368,88"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="318,14,307,10,287,8,269,10,258,15,252,21,251,31,247,27,247,19,254,10,268,5,287,3,308,5,323,15"/>
+<area shape="rect" id="Node000002" href="$namespace_tests.html#a87a83b7a536446c5fa451a8967d15a97" title="Reuses one system for a warm&#45;up and repeated analysis/report calls." alt="" coords="5,45,158,72"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="187,59,158,61,158,56,193,58"/>
+</map>
