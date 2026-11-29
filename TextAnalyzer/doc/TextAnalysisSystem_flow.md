@@ -4,14 +4,14 @@ The diagrams use Mermaid and can be displayed in a Markdown viewer with Mermaid 
 
 ## 1. What `main` currently executes
 
-If test suites are enabled through `RunConfig.h`, `main` runs all selected suites and exits with status 0 if they pass, or 1 otherwise. Normal application startup is skipped in that case.
+If test suites are enabled through `RunConfig.h`, `main` runs all selected suites and exits with status 0 if they pass, or 1 otherwise. Normal application startup is skipped in that case. This also applies to the profiling workload selected by `PROFILER_RUN_TESTS`: `main` calls `Tests::runProfilerTests()` after any other selected suites. Changing these compile-time switches requires rebuilding.
 
 Otherwise, `main` expects `<filename> [num_threads]`. It constructs `TextAnalysisSystem`, calls `analyzeFile(filename)` (which delegates to `analyzeText`), and prints `generateReport(results)` to standard output. It does not call `batchProcess` or save a report file in this path.
 
 ```mermaid
 flowchart TD
-    A[main] --> B{Are tests enabled?}
-    B -->|Yes| C[Run suites and return their status]
+    A[main] --> B{Any test or profiling suite enabled?}
+    B -->|Yes| C[Run selected suites including profiling and return combined status]
     B -->|No| D{Filename supplied?}
     D -->|No| E[Print usage and return 1]
     D -->|Yes| F[Read filename and optional numThreads]
@@ -181,3 +181,51 @@ The caller must keep the system alive and must not modify the text during analys
 - A recognized analyzer name with the wrong `std::any` payload type causes `std::bad_any_cast`.
 
 Batch processing scans one directory level with an exact, case-sensitive extension filter. It snapshots the input list before preparing the output directory. Each output name uses the input stem plus `_report.txt`; existing reports are overwritten. Non-standard exceptions propagate rather than being logged and skipped.
+
+
+## 9. Profiling workload flow
+
+`tests/ProfilerTests.cpp` exercises the same `analyzeText` and `generateReport`
+methods described above. It does not use `analyzeFile` or `batchProcess`.
+At this review, `PROFILER_RUN_TESTS` is set to `0` in `RunConfig.h`. To run only
+the profiling workload, set it to `1`, leave the other suites at `0`, and rebuild.
+No command-line arguments or input files are required for this path.
+
+The configured workload parameters are 100000 generated lines (1500000 words),
+20 measured iterations, and 3 worker threads. These are controlled by
+`PROFILER_TEXT_LINES`, `PROFILER_ITERATIONS`, and `PROFILER_THREADS`.
+
+```mermaid
+flowchart TD
+    A[main calls runProfilerTests] --> B[Generate text once in memory]
+    B --> C[Construct one TextAnalysisSystem]
+    C --> D[Warm-up: analyze text, validate results, generate report]
+    D --> E[Start steady-clock timer]
+    E --> F{More measured iterations?}
+    F -->|Yes| G[analyzeText using the same system and text]
+    G --> H[Validate results and generate report]
+    H --> I[Accumulate report bytes and release iteration results]
+    I --> F
+    F -->|No| J[Stop timer and print elapsed time and report bytes]
+    J --> K[Destroy system and return success to main]
+```
+
+The workload catches standard and non-standard exceptions, logs a failure, and
+returns `1`; successful completion returns `0`. `main` combines that status with
+those of any other enabled suites.
+
+Each analysis waits for its accepted tasks before the next iteration begins.
+Parallelism remains between the three analyzers, not between iterations.
+Reports are generated in memory and are not printed in full or written to files.
+The `std::uint64_t` byte counter accumulates report sizes, not the reports themselves.
+
+The printed duration includes analysis, validation, report formatting, and
+release of per-iteration results. It excludes input generation, system
+construction, warm-up, and system destruction. A profiler capturing the full
+process also records those excluded phases; console messages do not automatically
+restrict the profiler capture interval.
+
+Use Release x64 for performance measurements. See the
+[CPU profiling report](TextAnalyzer_CPU_Release_x64.md) for the recorded baseline,
+percentage interpretation, conclusions, and limitations. Its Doxygen page can
+also be referenced as @ref textanalyzer_cpu_release_x64.
